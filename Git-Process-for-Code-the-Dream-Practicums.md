@@ -46,7 +46,7 @@ Ideally, one would not have several team members working on the same files at th
 1. Once the reviewer(s) have approved the pull request, merge it into dev.
 1. Time for a new feature branch!
 
-A video explaining how to resolve merge conflicts is available [here](https://youtu.be/C9BIh78xYAI).
+A video explaining how to resolve merge conflicts is available [here](https://www.youtube.com/watch?v=C9BIh78xYAI).
 
 Periodically, when the dev branch is known to be stable, the mentor merges those changes into the main branch, and the application is deployed into production from there. Each student should learn how to do this deployment.
 
