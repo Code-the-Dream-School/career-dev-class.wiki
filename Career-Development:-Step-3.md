@@ -1,0 +1,134 @@
+# Recorded Video
+
+https://www.youtube.com/watch?v=DJNLwJ_zsCE
+
+This 1+ hour video is a recording from a previous practicum career class and provides a brief summary of the content for this week. For more examples and detailed explanations, please read the written content below.
+
+#Cover Letters
+
+Cover letters are usually optional, but if you're a decent enough writer and are interested enough in the job, you should write one because it can often be enough to push you over the edge. Plus, if you already have a template, it shouldn't take much more time or effort.
+
+To craft a basic cover letter, see the example here: 
+
+![](https://www.zippia.com/wp-content/uploads/2021/10/how-to-write-a-cover-letter.png)
+
+**Some quick tips:**
+* Always keep it to only one page.
+* Always adhere to the job posting's specific guidelines. If they tell you to submit your cover letter as a PDF, do it. If they tell you specifically to NOT submit a cover letter, than don't submit one. Failure to follow explicit instructions can result in the employer assuming you can't follow directions.
+* Explain why you want the job at the specific company - you can mention your interest in the company's mission, values, or goals. 
+* Emphasize your top accomplishments and experiences relevant to the role. 
+* Provide specific examples of your relevant skills and accomplishments that align directly with the job description.
+* Optional: You can address employment gaps and career transitions by explaining how these unique experiences have contributed to your qualifications and make you a stronger candidate for the position.
+* Optional: In terms of formatting, you also have the option of listing your key relevant accomplishments and/or skills in a bullet format instead of as its own paragraph. See here for an example:
+![](https://resumegenius.com/wp-content/uploads/cover-letter-bullet-points-1.png)
+
+For more information on cover letters, please visit [here](https://www.myperfectresume.com/career-center/cover-letters/how-to/write).
+
+#Your Online Presence
+
+##Personal Branding
+
+You can think about your own brand as "what other people say about you when you're not in the room." 
+
+Imagine that for a moment. How would people describe you? Would this description differ if it came from close friends versus from a stranger who can access only your social media platforms? 
+
+Often, employers fit into this latter category. Because they don't know you, they rapidly make assumptions about you based on the few resources at their disposal: **your resume and public-facing online profiles.**
+
+That's why it's important to start cultivating your public profile carefully, especially since this is a huge part of how you begin networking. Countless job seekers use their network to find the “[hidden job market](https://www.indeed.com/career-advice/finding-a-job/hidden-job-market)” since many jobs are not even posted on any job board or website. 
+
+The more aware you are of how your professional brand tells your story and helps you communicate your evolving career experience, the more successful you will be in your ongoing career goals.
+
+_**Note**: remember that employers will also sometimes review your social media profiles (e.g. Instagram, Facebook, etc.) during the hiring process! Make sure that all of your public-facing profiles are employer-friendly and/or your privacy settings are turned on!_
+
+##LinkedIn
+
+Your LinkedIn profile is one of the most important parts of your online presence and personal brand. It is essentially an online version of your resume, but better! It's interactive, follows a standardized format, isn't limited to a couple of pages, and allows you to attach work samples. 
+
+[95% of employers use LinkedIn](https://workmonger.com/6-linkedin-strategies-that-help-recruiters-find-you/) as their go-to platform to source talent, which means that it's essential for job seekers to have a complete LinkedIn profile. Additionally, having a complete profile makes you 40 times more likely to receive job opportunities. 
+
+Once you have a profile, you can use LinkedIn to do the following job-searching tasks: 
+* Find and apply to job listings 
+* Grow your professional network 
+* Find someone to conduct an informational interview with
+* Share and find work-related news and tips 
+* Share your professional history and projects with employers 
+* Get recruited 
+
+## LinkedIn Profile Sections
+Happily, because LinkedIn profiles are similar to resumes, you're able to copy and paste a lot of the information that's on your resume, which makes creating a profile easy. There are, however, some additional components and considerations, which you can review below.
+
+### Custom URL
+When polishing your LinkedIn profile, the first thing to do is create a customized URL for your profile. Customized URLs look **cleaner** on your resume and **make it easier for employers to find your profile.**
+
+Ideally, your customized URL should follow the naming convention "FirstName-LastName," or something similar. If that's unavailable, choose a variation of your name that's still recognizable, simple, and professional.
+
+### Profile Photo
+One of the first steps in completing your LinkedIn profile is to add a profile photo. When you have a LinkedIn profile photo, you can get up to **[21 times more profile views](https://www.linkedin.com/help/linkedin/answer/a554351/how-do-i-create-a-good-linkedin-profile-?lang=en) than users without a photo.**
+
+You want your profile photo to showcase the best, most professional version of yourself. 
+
+The photo should reflect what you might look like when you go in for an interview and should be representative of what you look like currently. Here are some guidelines that your LinkedIn profile photo should adhere to:
+* **Smile**. Like everyone else, employers prefer working with people who are friendly and fun to be around. A smile is the best way to signal that you are.
+* **Be professional.** No sunglasses, hats, or potentially offensive logos.
+* **Be in focus.** Either use a neutral, nondescript background or a camera lens that blurs your background so that you're the main focus of the photo and nothing distracts from you. For the same reason, you should be the only person in the photo, and your head and shoulders should be taking up at least 60% of the frame.
+* **Opt for high quality.** Your photo doesn't need to be taken by a professional photographer, but it should be high quality, have sharp (not fuzzy) focus, and be well-lit. (No selfies!)
+
+![Example headshots / profile pictures](https://github.com/Code-the-Dream-School/React-Node-Practicum/blob/528282f4872c7506350a5fe9e707d525f7d9d5c3/headshots.png?raw=true)
+
+#### Background Photo
+The next thing to consider is customizing your background photo. This is the long photo that's displayed at the top of your LinkedIn profile. While it's okay to keep the generic image, uploading a background image can add visual interest to your profile and help it be more memorable to viewers.
+
+If you do choose to customize your background photo, try to choose one that has the same color scheme as your portfolio or resume. You can also use your background photo to keep a consistent brand, or you can pick an image that reflects your location or the industry that you're transitioning into. Just keep it professional, high quality, and simple—you want it to enhance your LinkedIn profile, not be a distraction.
+
+You can either use your own image or something that you find online, like from the free photo-sharing site [Unsplash](https://unsplash.com/). 
+
+### Headline
+Your headline are the words that you see right below your name on your profile page. LinkedIn automatically makes your headline the title of your current job. However, you can update it to reflect the job that you want, such as, "Frontend Developer," "FullStack Developer," or "UX Designer."
+
+### About
+Like the summary section of your resume, the LinkedIn About section is an opportunity to control your story. Be strategic about what you write in this section, knowing that how you describe yourself influences the way that viewers think about you.
+
+Are you a former technical support person, or are you a frontend developer with expertise in a particular industry (finance, healthcare, etc.)? Are you a developer with a knack for design?
+
+Generally, you can use the summary section of your resume as a starting point. But because you're not limited by space, it's okay to expand and be a tiny bit less formal.
+
+For example, it's helpful to say what motivates you, share a relevant personal anecdote, or identify your top skills. You can demonstrate that you're someone who works well on a team, mention impressive projects, or provide links to your portfolio.
+
+Finally, **write in first person**. Viewers know that you're filling out your own LinkedIn profile, so it's a lot more natural to use language that reflects that. Here's an example of an interesting LinkedIn About section:
+
+> _I am a digital media entrepreneur, marketer, and full-stack web developer who lives at the intersection of technology, art, and content creation. I currently work in marketing for one of the world's largest technology companies and spend my time outside the office empowering women through my digital platform, mentoring, and service work._
+
+> _My specialties are digital marketing, growth hacking, SEO, content creation, blogging, web design, full-stack web development, HTML, CSS, JavaScript, JQuery, Bootstrap, AngularJS, ReactJS, Drupal, UX/UI Design, Adobe Creative Suite (Photoshop, Illustrator, InDesign), design principles, color theory, wireframing, and digital media._
+
+### Experience 
+Your LinkedIn Experience section should mirror the experience section on your resume. 
+
+While you need to manually write in your job title, company name, and location, and select your start and end dates, you can copy and paste the bulleted accomplishments on your resume for that job. 
+
+LinkedIn doesn't have formatting options, so you can **use hyphens (-) or dots (•) for bullets.** When you finish adding entries, cross-reference them with the entries on your resume to ensure that they match.
+
+You indeed have more space on your LinkedIn profile than on your resume, but that doesn't mean that an employer's attention is infinite. 
+
+Resist the temptation to overload your profile with unnecessary details or jobs that you had more than a decade ago. If you do choose to add more detail to your LinkedIn profile, it should be by adding accomplishments that are relevant to the job that you want but didn't have room for on your one-page resume.
+
+### Education
+Like your Experience section, your LinkedIn Education section should match the education entries on your resume.
+
+### Skills & Endorsements
+You can add up to **50 skills** in this section, and we recommend that you aim for that. Recruiters often use this section to search for candidates, so the more relevant skills you can add, the more likely you'll come up in their search.
+
+After you have connected to all of your teammates in your group, you can **[endorse skills](https://www.linkedin.com/help/linkedin/answer/a565106)** for another person’s profile. 
+
+Do that for all of your teammates, and remind them to do it for you too!
+
+### Recommendations
+Since you're probably new to your chosen field, having someone vouch for you can be incredibly valuable.
+
+Your **mentor** is a good person to ask for a recommendation because they can verify that you've mastered the skills of your program before you graduate. A **peer** who you've collaborated with on a project, or someone who can speak to your professional skills, may also be good people to ask.
+
+### LinkedIn Connections
+Something to think about is how many people you're connected to on LinkedIn. The more connections that you have, the easier it is for you to get introductions to a company, and the easier it is for employers to find your profile. So be intentional, and aim to have **at least 50 connections** right now.
+
+Search for and connect with past and current coworkers, past and current students from Code the Dream, your family, friends, and people you meet at networking events. LinkedIn also helps you find people to connect. Just click the "My Network" link in the top navigation. When the new page loads, you'll see a variety of people you may know.
+
+LinkedIn is far less personal than other social media platforms, and it is intended for networking. So, it's okay to extend and accept invitations to connect with other LinkedIn users, even if they're strangers.
