@@ -21,19 +21,27 @@ If you are not sure, contact us! We are here to help.
 You can start by checking the most popular job boards like Indeed, LinkedIn Jobs, Glassdoor, and ZipRecruiter. However, here's a couple more that focus on niche topics:
 
 [Welcome to the Jungle](https://us.welcometothejungle.com/) -- "Only the most exciting, innovative and fast-moving companies"
+
 [Himalayas](https://himalayas.app/jobs) -- For remote jobs
+
 [We Work Remotely](https://weworkremotely.com/) -- For remote jobs
 
 [DiversityWorkers](https://www.diversityworkers.com/) -- A simple job board focused on diversity
+
 [Diversity Tech](https://jobs.diversifytech.com/) -- For underrepresented people in tech
 
 [Builtin](https://builtin.com/) -- For startups tech jobs
+
 [wellfound](https://wellfound.com/) -- For startups
+
 [echo jobs](https://echojobs.io/) -- For software engineering jobs
 
 [Tech Jobs for Good](https://www.techjobsforgood.com/) -- For tech jobs that help make the world a better place
+
 [Idealist] (https://www.idealist.org/en/jobs) -- For jobs at nonprofits or other organizations that focus on social good
+
 [Impact Source] (https://www.impactsource.ai/jobs) -- For jobs focused on positive social impact
+
 [Public Sector Job Board] (https://publicsectorjobboard.substack.com/) -- For an easy unified list of government roles (including federal, state, city, etc.)
 
 ## How can I make my job search more effective with keywords?
