@@ -38,11 +38,11 @@ You can start by checking the most popular job boards like Indeed, LinkedIn Jobs
 
 [Tech Jobs for Good](https://www.techjobsforgood.com/) -- For tech jobs that help make the world a better place
 
-[Idealist] (https://www.idealist.org/en/jobs) -- For jobs at nonprofits or other organizations that focus on social good
+[Idealist](https://www.idealist.org/en/jobs) -- For jobs at nonprofits or other organizations that focus on social good
 
-[Impact Source] (https://www.impactsource.ai/jobs) -- For jobs focused on positive social impact
+[Impact Source](https://www.impactsource.ai/jobs) -- For jobs focused on positive social impact
 
-[Public Sector Job Board] (https://publicsectorjobboard.substack.com/) -- For an easy unified list of government roles (including federal, state, city, etc.)
+[Public Sector Job Board](https://publicsectorjobboard.substack.com/) -- For an easy unified list of government roles (including federal, state, city, etc.)
 
 ## How can I make my job search more effective with keywords?
 
