@@ -59,11 +59,8 @@ Below is a list of job titles that our CTD alumni have landed in over the years.
 _Please be mindful that backgrounds and years of experience of our CTD alumni vary, so be sure to govern yourself accordingly regarding requirements/qualifications._
 
 Artificial Intelligence Engineer
-
 Business Analyst
-
 Business Systems Analyst 
-
 Cloud Support Technician
 
 Data Analyst
@@ -146,7 +143,6 @@ Web Designer
 
 Wordpress Developer
 
-<img width="1600" height="840" alt="image" src="https://github.com/user-attachments/assets/751ac948-9870-4df8-a393-05cbe75a1094" />
 
 ## Should I customize my application for each job?
 
