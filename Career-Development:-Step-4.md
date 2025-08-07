@@ -48,12 +48,60 @@ You can start by checking the most popular job boards like Indeed, LinkedIn Jobs
 
 Use keywords that match your skills, tech stack, and preferred job titles. For example:
 
-Frontend Developer → "React," "JavaScript," "CSS"
+Frontend Developer → "React," "JavaScript," "CSS," "Frontend"
 
-Backend Developer → "Node.js," "Ruby on Rails," "API"
+Backend Developer → "Node.js," "Ruby on Rails," "API," "Backend"
 
-Full Stack Developer → combine frontend + backend keywords
-Tip: Try variations of job titles like "Software Engineer," "Web Developer," and "Application Developer."
+Full Stack Developer → combine frontend + backend keywords and/or use "Fullstack"
+
+Below is a list of job titles that our CTD alumni have landed in over the years. Feel free to utilize these as keywords in your own job search! 
+
+_Please be mindful that backgrounds and years of experience of our CTD alumni vary, so be sure to govern yourself accordingly regarding requirements/qualifications._
+
+Artificial Intelligence Engineer
+Business Analyst
+Business Systems Analyst 
+Cloud Support Technician
+Data Analyst
+Data Engineer
+Database Support Specialist
+Datacenter Technician
+DevOps Engineer
+Digital Accessibility Consultant
+Gameplay Engineer
+Information Security Engineer
+Information Systems Engineer
+Information Technology Instructor
+Information Technology Operations Engineer
+IT Analyst
+IT Associate
+IT Support Technician
+IT Systems Analyst
+Mainframe Support Engineer
+Network and Database Administrator
+Principal Engineer
+Product Designer
+Product Marketing Manager
+Product Support Engineer
+Scrum Master
+ServiceNow Developer
+Software Analyst
+Software Developer Engineer Apprentice
+Software Development Consultant
+Software Support Specialist
+Support Consultant
+System Engineer
+System Integration Specialist
+Tech Support Associate
+Technical Consultant
+Technical Recruiter
+Technical Support Specialist
+Technology Apprentice
+Technology Investment Banking Associate
+Test Analyst
+UI/UX Designer
+Web Designer
+Wordpress Developer
 
 ## Should I customize my application for each job?
 
@@ -75,18 +123,46 @@ Some quick tips in customizing:
 
 ## How do I keep track of where I’ve applied?
 
-Tracking prevents duplicate applications and helps you follow up on time.
+Think of your job search like a detective case — you’re collecting clues (job postings), following leads (applications), and making sure no suspect (employer) slips through the cracks.
 
-Huntr: A free tool that lets you save job postings, track application stages, and store notes.
+If you don’t track your applications, here’s what can happen:
 
-Jira: If you’re used to using Jira in your apprenticeship, you can set up a job search project board with columns like To Apply, Applied, Interviewing, Offer/Rejected.
+* You apply twice to the same job without realizing it (oops).
+* You forget where you applied when a recruiter calls and have to wing it during the interview.
+* You miss deadlines for follow-ups or interviews.
+
+Tracking your applications isn’t optional — it’s absolutely _essential_ if you want to stay organized, follow up like a pro, and avoid embarrassing mix-ups.
+
+### Two easy ways to track your job search:
+
+**1. Google Sheets (The DIY Detective Board)**
+
+Make a simple spreadsheet with columns like:
+
+* Company
+* Job Title
+* Link to Posting
+* Date Applied
+* Status (To Apply / Applied / Interviewing / Offer / Rejected)
+* Notes (e.g., recruiter’s name, follow-up date)
+
+_Bonus: You can sort and filter your spreadsheet to focus on the hottest leads._
+
+**2. Huntr (The Drag-and-Drop Magic Board)**
+
+* A free tool built just for job seekers.
+* Save job postings with one click from almost any site using the Huntr Chrome Extension.
+* Organize them in a Trello-styled Kanban board: Saved, Applied, Interviewing, Offer, etc.
+* Add notes, upload resumes, and set reminders to follow up.
+
+### Pro Tip:
+Whether you use Google Sheets, Huntr, or even Jira, update your tracker every time you apply. Think of it as logging a new “case file” in your investigation—because when you land that interview, you’ll want all your intel in one place.
 
 ## Should I use a recruiter?
 
 Recruitment agencies vary wildly in quality, and their usefulness varies from location to location. Keep in mind that you are a product to them; their business model is to throw as many viable bodies at their client as acceptable in the hope one sticks.
 
 If they have a special deal to source candidates for an employer, this might be a good thing, but often you will have recruiters that do cold pitches with you to test the material. In some locations, tech recruiters are the norm for how you land your first job. In others, they are total wastes of time. Ask around to figure out how your local tech scene works.
-
 
 ## Any other tips for starting my job search?
 
