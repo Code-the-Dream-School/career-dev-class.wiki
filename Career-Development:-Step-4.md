@@ -179,8 +179,6 @@ Tracking your applications isn’t optional — it’s absolutely _essential_ if
 
 ### Two easy ways to track your job search:
 
-![](https://i.ytimg.com/vi/rqqrZp4wPc8/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDQiVZJTJ5jc75u-FXwQ1njCFjeoQ)
-
 1. **Google Sheets**
 
 Make a simple spreadsheet with columns like:
@@ -194,7 +192,8 @@ Make a simple spreadsheet with columns like:
 
 _Bonus: You can sort and filter your spreadsheet to focus on the hottest leads._
 
-![](https://huntr.co/images/job-tracker-dynamic-board.png)
+![](https://i.ytimg.com/vi/rqqrZp4wPc8/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDQiVZJTJ5jc75u-FXwQ1njCFjeoQ)
+
 
 2. **[Huntr](https://huntr.co/)**
 
@@ -203,8 +202,9 @@ _Bonus: You can sort and filter your spreadsheet to focus on the hottest leads._
 * Organize them in a Trello-styled Kanban board: Saved, Applied, Interviewing, Offer, etc.
 * Add notes, upload resumes, and set reminders to follow up.
 
-### Pro Tip:
-Whether you use Google Sheets, Huntr, or even Jira, update your tracker every time you apply. Think of it as logging a new “case file” in your investigation—because when you land that interview, you’ll want all your intel in one place.
+![](https://huntr.co/images/job-tracker-dynamic-board.png)
+
+**HOT TIP:** Whether you use Google Sheets, Huntr, or even Jira, update your tracker every time you apply. Think of it as logging a new “case file” in your investigation — because when you land that interview, you’ll want all your intel in one place!
 
 ## Should I use a recruiter?
 
