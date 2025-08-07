@@ -59,8 +59,11 @@ Below is a list of job titles that our CTD alumni have landed in over the years.
 _Please be mindful that backgrounds and years of experience of our CTD alumni vary, so be sure to govern yourself accordingly regarding requirements/qualifications._
 
 Artificial Intelligence Engineer
+
 Business Analyst
+
 Business Systems Analyst 
+
 Cloud Support Technician
 
 Data Analyst
@@ -176,7 +179,9 @@ Tracking your applications isn’t optional — it’s absolutely _essential_ if
 
 ### Two easy ways to track your job search:
 
-**1. Google Sheets (The DIY Detective Board)**
+![](https://i.ytimg.com/vi/rqqrZp4wPc8/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDQiVZJTJ5jc75u-FXwQ1njCFjeoQ)
+
+1. **Google Sheets**
 
 Make a simple spreadsheet with columns like:
 
@@ -189,7 +194,9 @@ Make a simple spreadsheet with columns like:
 
 _Bonus: You can sort and filter your spreadsheet to focus on the hottest leads._
 
-**2. Huntr (The Drag-and-Drop Magic Board)**
+![](https://huntr.co/images/job-tracker-dynamic-board.png)
+
+2. **[Huntr](https://huntr.co/)**
 
 * A free tool built just for job seekers.
 * Save job postings with one click from almost any site using the Huntr Chrome Extension.
