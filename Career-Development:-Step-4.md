@@ -58,93 +58,47 @@ Below is a list of job titles that our CTD alumni have landed in over the years.
 
 _Please be mindful that backgrounds and years of experience of our CTD alumni vary, so be sure to govern yourself accordingly regarding requirements/qualifications._
 
-Artificial Intelligence Engineer
-
-Business Analyst
-
-Business Systems Analyst 
-
-Cloud Support Technician
-
-Data Analyst
-
-Data Engineer
-
-Database Support Specialist
-
-Datacenter Technician
-
-DevOps Engineer
-
-Digital Accessibility Consultant
-
-Gameplay Engineer
-
-Information Security Engineer
-
-Information Systems Engineer
-
-Information Technology Instructor
-
-Information Technology Operations Engineer
-
-IT Analyst
-
-IT Associate
-
-IT Support Technician
-
-IT Systems Analyst
-
-Mainframe Support Engineer
-
-Network and Database Administrator
-
-Principal Engineer
-
-Product Designer
-
-Product Marketing Manager
-
-Product Support Engineer
-
-Scrum Master
-
-ServiceNow Developer
-
-Software Analyst
-
-Software Developer Engineer Apprentice
-
-Software Development Consultant
-
-Software Support Specialist
-
-Support Consultant
-
-System Engineer
-
-System Integration Specialist
-
-Tech Support Associate
-
-Technical Consultant
-
-Technical Recruiter
-
-Technical Support Specialist
-
-Technology Apprentice
-
-Technology Investment Banking Associate
-
-Test Analyst
-
-UI/UX Designer
-
-Web Designer
-
-Wordpress Developer
+* Artificial Intelligence Engineer
+* Business Analyst
+* Business Systems Analyst 
+* Cloud Support Technician
+* Data Analyst
+* Data Engineer
+* Database Support Specialist
+* Datacenter Technician
+* Digital Accessibility Consultant
+* Gameplay Engineer
+* Information Security Engineer
+* Information Systems Engineer
+* Information Technology Instructor
+* Information Technology Operations Engineer
+* IT Analyst
+* IT Associate
+* IT Support Technician
+* IT Systems Analyst
+* Mainframe Support Engineer
+* Network and Database Administrator
+* Product Designer
+* Product Marketing Manager
+* Product Support Engineer
+* Scrum Master
+* ServiceNow Developer
+* Software Analyst
+* Software Developer Engineer Apprentice
+* Software Development Consultant
+* Software Support Specialist
+* Support Consultant
+* System Engineer
+* System Integration Specialist
+* Tech Support Associate
+* Technical Consultant
+* Technical Recruiter
+* Technical Support Specialist
+* Technology Apprentice
+* Technology Investment Banking Associate
+* Test Analyst
+* UI/UX Designer
+* Web Designer
 
 
 ## Should I customize my application for each job?
