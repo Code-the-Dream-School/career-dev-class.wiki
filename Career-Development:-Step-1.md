@@ -1,6 +1,6 @@
 # Recorded Video for Career Mindset: 
 
-https://youtu.be/_HM3-TH3RLk
+https://www.youtube.com/watch?v=_HM3-TH3RLk&feature=youtu.be
 
 This video is a recording of a previous workshop from 2025. For more examples and detailed explanations, please read the written content below.
 
