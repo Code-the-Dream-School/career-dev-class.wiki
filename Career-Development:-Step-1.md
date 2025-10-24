@@ -1,8 +1,8 @@
 # Recorded Video for Career Mindset: 
 
-https://www.youtube.com/watch?v=nJKSY1I-7Dw 
+https://youtu.be/_HM3-TH3RLk
 
-This 25 min video provides a brief summary of this week's content. For more examples and detailed explanations, please read the written content below.
+This video is a recording of a previous workshop from 2025. For more examples and detailed explanations, please read the written content below.
 
 # Where to Start (Part 1): Understanding Yourself
 
