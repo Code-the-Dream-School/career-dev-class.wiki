@@ -1,3 +1,5 @@
+**## [Recorded Video](https://www.youtube.com/watch?v=rdUY-4YoGvQ&list=PLYvE5YXWTfw9-_yq3le-MK0MLEeGRqZl2&index=1)**
+
 # Interview Prep
 
 Interviewing is a key part of the hiring process. It can take more than dozens of applications to get a single interview, so it's important to make a good impression with every opportunity that you get. Luckily, there's a lot that you can do to prepare for your next interview, even before it's scheduled.
