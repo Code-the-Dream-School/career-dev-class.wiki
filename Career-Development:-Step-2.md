@@ -1,7 +1,9 @@
 
-**[Recorded Video](https://www.youtube.com/watch?v=oW8iecwMa3o&list=PLYvE5YXWTfw9-_yq3le-MK0MLEeGRqZl2&index=3)**
+## **[Recorded Video](https://www.youtube.com/watch?v=oW8iecwMa3o&list=PLYvE5YXWTfw9-_yq3le-MK0MLEeGRqZl2&index=3)**
 
-This video is a recording of our most recent previous workshop on this topic. For more examples and detailed explanations, please read the written content below.
+This video is a recording of our most recent workshop on this topic. It covers many of the same ideas, but not all of the examples and details included in the written content below.
+
+It’s mainly here for those who prefer learning through video or audio. Hearing concepts explained in different ways can really help with retention. However, be sure to read the full guide below so you don’t miss anything important.
 
 # All About Resumes
 
