@@ -1,9 +1,11 @@
 
 **[Recorded Video](https://www.youtube.com/watch?v=_HM3-TH3RLk&list=PLYvE5YXWTfw9-_yq3le-MK0MLEeGRqZl2&index=4)**
+_(46 minutes)_
 
 This video is a recording of our most recent previous workshop on this topic. For more examples and detailed explanations, please read the written content below.
 
-# Part 1: Understanding Yourself
+# Part 1: Understanding Yourself 
+_(2-4 hours)_
 
 Before diving into job boards, take time to understand your strengths, interests, and values. It helps you:
 
@@ -105,6 +107,7 @@ If you need ideas, check out the examples below.
 * Organization: Keeping track of information and tasks in a structured manner.
 
 # Part 2: Understanding The Job Market
+_(3-5 hours)_
 
 Now that you have a better understanding of your own strengths and interests, it's time to shift our focus from internal to external. What career options are out there? What are the jobs and organizations available? Is your dream job realistic or would you need to consider more education, skill-building, or experience before that can happen?
 
@@ -112,21 +115,29 @@ The best way to answer these questions is to job search! At this point in time, 
 
 ![alt](https://businessjargons.com/wp-content/uploads/2023/07/window-shopping1.jpg)
 
+Your goal is to find answers to questions like…
+
+* What jobs are out there? 
+* What do employers want? 
+* Is your dream job realistic or would you need to consider more education, skill-building, or experience before that can happen?
+
 ## Your First Task: Research Job Postings
 
 **1. Start a LinkedIn or Indeed account:** These are two of the most popular job boards, and it will increase your exposure to different job postings. _(Optional: You may also use other popular job platforms as well like Glassdoor or industry-specific websites or newsletters that post job openings.)_
 
-**2. Search for roles you're interested in using different search terms.** For example: "frontend developer," "fullstack associate," "React engineer," etc. Experiment with different keywords. Try making the filters more specific or less specific and see what comes up. _(Tip: I personally like to start with a very vague keyword like "Javascript" and then slowly add more filters to narrow the results to <50 jobs before I start to look through them)_
+**2. Search for roles you're interested in using different search terms.** For example: "frontend developer," "fullstack associate," "React engineer," etc. Experiment with different keywords. Try making the filters more specific or less specific and see what comes up. 
 
-**3. Note what job titles are coming up:** Are the jobs you're most interested in using the word "developer" instead of "engineer?" Or maybe you've realized that jobs that include "entry-level" or "early career" in the title are the ones you're the best fit for. 
+* Does searching for the tech stack (like "Javascript") and then slowly add more filters to narrow the results work better or worse than just searching for "Software Developer?"
+* What's the difference between "developer" instead of "engineer?" 
+* Do the keywords “Early Career,” “Emerging Talent,” “Training,” “Apprenticeship,” and “Mentorship” lead you to finding entry-level type roles?
 
-**4. Identify 3 job postings that you're really excited about. Copy and paste them into ChatGPT or any other AI tool and ask "what do these job postings have in common?" (You can also just read through them yourself)
+**3. Identify 3 job postings that you're really excited about.** Copy and paste them into ChatGPT or any other AI tool and ask "what do these job postings have in common?" (You can also just read through them yourself)
 
-**5. Keep track of what recurring requirements come up**: What skills, tools, and experiences are in high demand? Do your favorite job postings ask for you to know Python? Are almost all of the jobs asking for you to be an expert with GitHub? If you have the required skills, take note that these words should be emphasized on your resume; if you don't have these skills, start making a plan to learn them (either through YouTube, online courses, or other resources).
+**4. Keep track of what recurring requirements come up**: What skills, tools, and experiences are in high demand? Do your favorite job postings ask for you to know Python? Are almost all of the jobs asking for you to be an expert with GitHub? If you have the required skills, take note that these words should be emphasized on your resume; if you don't have these skills, start making a plan to learn them (either through YouTube, online courses, or other resources).
 
-**6. Track your findings:** Use a spreadsheet or app to track your favorite job roles or companies. This will help you to continue the process of identifying patterns as well as staying organized.
+**5. Track your findings:** Use a spreadsheet or app to track your favorite job roles or companies. This will help you to continue the process of identifying patterns as well as staying organized.
 
-### Imposter Syndrome
+## Your Second Task: Power Through the Imposter Syndrome
 
 Does this image look familiar? If you've done any of the things described in this picture, you've experienced Imposter Syndrome!
 
@@ -142,13 +153,50 @@ There's nothing like looking at job postings to make you feel like you know abso
 
 So if this happens to you, look back at these exercises and remember your strengths, your perseverance, and how far you've come!
 
-Most importantly, also remember that these job postings are employers searching for their "dream" candidate - they don't expect to hire someone with _everything_ listed, and they're a LOT more flexible than you might think. Studies show that you really only need to fit 50% of the job posting requirements to get an interview. 
 
 ![alt](https://www.theladders.com/wp-content/uploads/ts-requirements_required-1.png)
 
-You won't know unless you try. So when in doubt, APPLY! 
+**Q: What if I don’t meet all the requirements?**
 
-# Your Second Task: Use Your Network
+A: Most candidates only meet about 50–70% of the qualifications at most. Remember that these job postings are employers searching for their "dream" candidate - they don't expect to hire someone with _everything_ listed, and they're a LOT more flexible than you might think. You won't know unless you try. So when in doubt, APPLY! 
+
+**Q: Do I need a degree if a job posting lists one?**
+
+A: Not always. If it says “or equivalent experience” or “degree preferred,”  that usually means they’re open to people without one—especially if you’ve done relevant projects, classes, or apprenticeships like this one! 
+
+**Q: Should I only look for roles labeled “entry-level”?**
+
+A: Not necessarily. Titles vary a lot between companies. A job labeled “junior” or without a level might still be a great fit. Focus more on the description than the title! Anything that asks for less than 5 years of experience is generally close enough to what you have as an apprentice.
+
+**Q: What if I see a job that seems too good to be true?**
+
+A: It probably is! Job scams are unfortunately common. Major red flags include text-only communication, super fast offers, or any request involving money (gift cards, checks, etc.). If you’re unsure about a job, ask us!
+
+**Q: What if I don’t see any jobs I’m excited about?**
+
+A: That’s okay! It can take time. Track what does interest you and use it to refine your goals. You might also discover new paths you hadn’t considered! For example, here is a [list of job titles](https://docs.google.com/document/d/1qPCbH2NN3PP7hrFhMnNNcAWI4P7UkBiMa3hb-iObk20/edit?usp=sharing) that Code the Dream alumni have landed after leaving CTD.
+
+
+## Your Third Task: Research Your Workplace Preferences
+
+As you start exploring job options, it's important to know what kind of work environment helps you thrive. Reflecting on the list below will help you discover different workplace characteristics like flexibility, teamwork, or mission alignment. Decide which ones matter _most_ to you.
+
+For each characteristic, ask yourself:
+
+* Would I still apply if this was missing or less than what I wanted? → Nice to Have
+* Would I feel stuck or burn out within 3-6 months if I don’t have this? → Must-Have / Non-Negotiable
+
+Think not only about what you want, but what you can realistically **afford to wait for** based on your financial situation and timeline. Consider your answers to these questions:
+
+* If this took 12 months vs. 3 months to find, would I still hold out for it?
+* How long can I stay in job search before I need income?
+* Which things could I compromise on if I knew the offer would arrive tomorrow?
+
+Being clear on your priorities now will help you focus your job search later and avoid roles that aren't a good fit.
+
+![alt](https://cdn-res.keymedia.com/cms/images/us/035/0365_638888336784849293.png)
+
+## Your Fourth Task: Use Your Network
 
 Have you ever heard someone say something like, _“oh, I just got really lucky because my old roommate’s parent’s neighbor happened to work here, so I got an interview through them!_” That’s not luck – that’s networking!
 
@@ -173,6 +221,14 @@ Make sure you come prepared with questions and have done some research about the
 
 # What's Next? Putting It All Together In A Resume
 
-At this point, you should now have completed research about yourself AND research about what opportunities are out there. The last step is about **connecting these two things together.** Specifically, we'll discuss how to put them together in your resume first.
+At this point, you should now have: 
+* A list of your top 3 favorite skills (the overlap of strength + enjoyment)
+* Written feedback from at least 1–3 people about your strengths
+* Identified recurring required skills or tools in at least 3 job postings you’re excited about
+* Noted any skill gaps you may want to work on
+* Identified your Workplace Must-Haves vs. Nice-to-Haves
+* Asked at least one person for an informational interview
+
+The next step is about **connecting these two things together.** Specifically, we'll discuss how to put them together in your resume first.
 
 Move on to Step 2 to learn how to create and/or polish up your resume!
