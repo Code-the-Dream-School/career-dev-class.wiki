@@ -1,4 +1,7 @@
-[Recorded Video](https://www.youtube.com/watch?v=oW8iecwMa3o&list=PLYvE5YXWTfw9-_yq3le-MK0MLEeGRqZl2&index=3)
+
+**[Recorded Video](https://www.youtube.com/watch?v=oW8iecwMa3o&list=PLYvE5YXWTfw9-_yq3le-MK0MLEeGRqZl2&index=3)**
+
+This video is a recording of our most recent previous workshop on this topic. For more examples and detailed explanations, please read the written content below.
 
 # All About Resumes
 
