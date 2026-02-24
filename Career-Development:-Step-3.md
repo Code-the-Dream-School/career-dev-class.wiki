@@ -25,9 +25,9 @@ To craft a basic cover letter, see the example here:
 
 For more information on cover letters, please visit [here](https://www.myperfectresume.com/career-center/cover-letters/how-to/write).
 
-#Your Online Presence
+# Your Online Presence
 
-##Personal Branding
+## Personal Branding
 
 You can think about your own brand as "what other people say about you when you're not in the room." 
 
