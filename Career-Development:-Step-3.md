@@ -1,8 +1,11 @@
 
-
 ## [Recorded Video](https://www.youtube.com/watch?v=Ej2NJmPcURY&list=PLYvE5YXWTfw9-_yq3le-MK0MLEeGRqZl2&index=2)
 
-#Cover Letters
+This video is a recording of our most recent workshop on this topic. It covers many of the same ideas, but not all of the examples and details included in the written content below.
+
+It’s mainly here for those who prefer learning through video or audio. Hearing concepts explained in different ways can really help with retention. However, be sure to read the full guide below so you don’t miss anything important.
+
+# Cover Letters
 
 Cover letters are usually optional, but if you're a decent enough writer and are interested enough in the job, you should write one because it can often be enough to push you over the edge. Plus, if you already have a template, it shouldn't take much more time or effort.
 
@@ -38,7 +41,7 @@ The more aware you are of how your professional brand tells your story and helps
 
 _**Note**: remember that employers will also sometimes review your social media profiles (e.g. Instagram, Facebook, etc.) during the hiring process! Make sure that all of your public-facing profiles are employer-friendly and/or your privacy settings are turned on!_
 
-##LinkedIn
+## LinkedIn
 
 Your LinkedIn profile is one of the most important parts of your online presence and personal brand. It is essentially an online version of your resume, but better! It's interactive, follows a standardized format, isn't limited to a couple of pages, and allows you to attach work samples. 
 
