@@ -1,12 +1,17 @@
 # Recorded Video for Career Mindset: 
 
-https://www.youtube.com/watch?v=_HM3-TH3RLk&feature=youtu.be
+https://www.youtube.com/watch?v=_HM3-TH3RLk&list=PLYvE5YXWTfw9-_yq3le-MK0MLEeGRqZl2&index=4
 
-This video is a recording of a previous workshop from 2025. For more examples and detailed explanations, please read the written content below.
+This video is a recording of our most recent previous workshop. For more examples and detailed explanations, please read the written content below.
 
 # Where to Start (Part 1): Understanding Yourself
 
-Learning about your strengths, passions, and drives is an empowering journey that helps lay the foundation for a successful job search. You'll be better able to identify roles that align with your interests and skills, feel more confident during interviews, and be more likely to find a job that you genuinely enjoy.
+Before diving into job boards, take time to understand your strengths, interests, and values. It helps you:
+
+* Find better-fit roles
+* Feel confident in interviews
+* Stand out in applications
+* Stay motivated and focused
 
 ![venn diagram of finding the right job](https://github.com/Code-the-Dream-School/React-Node-Practicum/blob/7e79d175119b998363479fd916793fc43085fc98/hedgehog.png?raw=true)
 
