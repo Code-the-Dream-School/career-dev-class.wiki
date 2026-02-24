@@ -1,5 +1,5 @@
 
-[Recorded Video](https://www.youtube.com/watch?v=_HM3-TH3RLk&list=PLYvE5YXWTfw9-_yq3le-MK0MLEeGRqZl2&index=4)
+**[Recorded Video](https://www.youtube.com/watch?v=_HM3-TH3RLk&list=PLYvE5YXWTfw9-_yq3le-MK0MLEeGRqZl2&index=4)**
 
 This video is a recording of our most recent previous workshop. For more examples and detailed explanations, please read the written content below.
 
@@ -39,7 +39,8 @@ The obvious problem with most "self-reflection" advice is that you often aren't 
 * What types of problems do you think I’m good at solving?
 * What aspect of work do you feel like I am great at?
 
-Need help? Here's a message template: "Hey [Name]! I’m doing a little career reflection and would love your honest take. What do you think are my strengths? Even a few quick thoughts would mean a lot. Thank you!"
+Need help? Here's a message template: 
+> "Hey [Name]! I’m doing a little career reflection and would love your honest take. What do you think are my strengths? Even a few quick thoughts would mean a lot. Thank you!"
 
 
 ### Your Second Task
@@ -107,7 +108,9 @@ If you need ideas, check out the examples below.
 
 Now that you have a better understanding of your own strengths and interests, it's time to shift our focus from internal to external. What career options are out there? What are the jobs and organizations available? Is your dream job realistic or would you need to consider more education, skill-building, or experience before that can happen?
 
-The best way to answer these questions is to job search! At this point in time, **treat job searching casually** - there's no need for you to apply for anything right now. You are job searching for the purpose of just seeing what's out there. 
+The best way to answer these questions is to job search! At this point in time, treat job searching like you're **window shopping** - there's no need for you to apply for anything right now! You are **job searching casually** for the purpose of just seeing what's out there. 
+
+![alt](https://businessjargons.com/wp-content/uploads/2023/07/window-shopping1.jpg)
 
 ## Your First Task: Research Job Postings
 
@@ -125,7 +128,25 @@ The best way to answer these questions is to job search! At this point in time, 
 
 ### Imposter Syndrome
 
-There's nothing like looking at job postings to make you feel like you know absolutely nothing, don't have nearly enough experience, and may never get a job. This is completely normal, and even brilliant, experienced, talented job seekers will feel the exact same way during their job search. So if this happens to you, look back at Step 1, and remember your strengths, your perseverance, and how far you've come! And also remember that these job postings are employers searching for their "dream" candidate - they don't expect to hire someone with _everything_ listed, and they're a LOT more flexible than you might think. You won't know unless you try! 
+Does this image look familiar? If you've done any of the things described in this picture, you've experienced Imposter Syndrome!
+
+![alt](https://www.verywellhealth.com/thmb/otwqoJ3HstZgmwYzRsZYT8wYrjo=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/imposter-syndrome-5089237-Final-d5b53a0d2f9b4a568022933d5f267930.jpg)
+
+The term “impostor phenomenon” was coined in 1978 by Georgia State University psychology professor Pauline Clance and psychologist Suzanne Imes in a study of high-achieving women. These psychologists discovered that many of their female clients seemed unable to internalize and accept their achievements. Instead, in spite of consistent objective data to the contrary, they attributed their successes to serendipity, luck, contacts, timing, perseverance, charm, or even the ability to appear more capable than they felt themselves to be (i.e faking it).
+
+In reality, what is happening is a mismatch between what you _think_ others know and what you _actually_ know. We all have areas in life that we are not experts in, and it's easy to overly focus where we're lacking.
+
+![alt](https://www.brisbanecounsellingcentre.com.au/wp-content/uploads/2020/11/Imposter-blog-header-iStock-1353814213.jpg)
+
+There's nothing like looking at job postings to make you feel like you know absolutely nothing, don't have nearly enough experience, and may never get a job. This is completely normal, and even brilliant, experienced, talented job seekers will feel the exact same way during their job search. 
+
+So if this happens to you, look back at these exercises and remember your strengths, your perseverance, and how far you've come!
+
+Most importantly, also remember that these job postings are employers searching for their "dream" candidate - they don't expect to hire someone with _everything_ listed, and they're a LOT more flexible than you might think. Studies show that you really only need to fit 50% of the job posting requirements to get an interview. 
+
+![alt](https://www.theladders.com/wp-content/uploads/ts-requirements_required-1.png)
+
+You won't know unless you try. So when in doubt, APPLY! 
 
 # Your Second Task: Use Your Network
 
