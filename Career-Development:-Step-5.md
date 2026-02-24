@@ -1,6 +1,11 @@
 
 
 ## [Recorded Video](https://www.youtube.com/watch?v=rdUY-4YoGvQ&list=PLYvE5YXWTfw9-_yq3le-MK0MLEeGRqZl2&index=1)
+_1 hr and 5 min_
+
+This video is a recording of our most recent workshop on this topic. It covers many of the same ideas, but not all of the examples and details included in the written content below.
+
+It’s mainly here for those who prefer learning through video or audio. Hearing concepts explained in different ways can really help with retention. However, be sure to read the full guide below so you don’t miss anything important.
 
 # Interview Prep
 
