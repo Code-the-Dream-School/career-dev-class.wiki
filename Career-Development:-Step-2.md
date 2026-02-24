@@ -1,3 +1,5 @@
+[Recorded Video](https://www.youtube.com/watch?v=oW8iecwMa3o&list=PLYvE5YXWTfw9-_yq3le-MK0MLEeGRqZl2&index=3)
+
 # All About Resumes
 
 If you are starting from scratch, focus on putting together a resume _draft_ first. Get all the information on the page first. We'll worry about the details and aesthetics later!
