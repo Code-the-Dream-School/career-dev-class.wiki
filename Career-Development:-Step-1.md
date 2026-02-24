@@ -1,7 +1,7 @@
 
 **[Recorded Video](https://www.youtube.com/watch?v=_HM3-TH3RLk&list=PLYvE5YXWTfw9-_yq3le-MK0MLEeGRqZl2&index=4)**
 
-This video is a recording of our most recent previous workshop. For more examples and detailed explanations, please read the written content below.
+This video is a recording of our most recent previous workshop on this topic. For more examples and detailed explanations, please read the written content below.
 
 # Part 1: Understanding Yourself
 
