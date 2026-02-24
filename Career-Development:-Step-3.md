@@ -1,5 +1,6 @@
 
 ## [Recorded Video](https://www.youtube.com/watch?v=Ej2NJmPcURY&list=PLYvE5YXWTfw9-_yq3le-MK0MLEeGRqZl2&index=2)
+_50 min_
 
 This video is a recording of our most recent workshop on this topic. It covers many of the same ideas, but not all of the examples and details included in the written content below.
 
