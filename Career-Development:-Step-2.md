@@ -14,6 +14,8 @@ If you are starting from scratch, focus on putting together a resume _draft_ fir
 
 As we start to create your resume, it's helpful to discuss in more detail what Applicant Tracking Systems are, how they work, and why they're important. 
 
+![alt](https://resumeworded.com/assets/images/how-ats-works.png)
+
 An _Applicant Tracking System_, or ATS, is a software application that electronically scans your resume for certain keywords and phrases to see if you're a match for a specific job listing.
 
 Employers often use an ATS during the first stage of the hiring process to filter out resumes (and, therefore, candidates) who don't seem like they're qualified for the job that they're applying to.
@@ -42,6 +44,8 @@ You may also choose a Google Doc template with the following steps:
 
 ## Style Guidelines
 
+**If you choose change your resume format in any way, please review the style guidelines below. **
+
 Although there is lots of room for creativity and personal preference, below are some guidelines that you should always follow for an easy-to-read resume.
 
 ### Length
@@ -50,12 +54,20 @@ Many employers spend less than 6 seconds looking at your resume, so you need to 
 Also, in almost all cases, you don't need to include any work experience from more than a decade ago or anything from high school.
 
 ### Font
-The font style and size you choose matter when developing a resume because they help with both readability and allowing your resume to be scanned by an Applicant Tracking System (ATS). Common fonts are sans serif font, like Arial, Calibri, or Verdana as well as serif font, like Times New Roman, Cambria, or Georgia. These fonts are ATS-friendly and preferred by recruiters. Do not use Comic Sans. Do not use cursive fonts or anything hard to read.
+Font choice affects readability and how well your resume works with Applicant Tracking Systems (ATS). Use simple, professional fonts like Arial, Calibri, Verdana, Times New Roman, Cambria, Georgia or other similar fonts since these are recruiter- and ATS-friendly. When in doubt, follow these rules:
+
+❌ Don’t use Comic Sans.
+
+❌ Don’t use cursive or hard-to-read fonts.
+
+❌ Don’t use more than two fonts total on your resume.
 
 ### Color
 You may add a dash of color if you’d like to your resume (as demonstrated by the first resume template in the list above). However, avoid overly bright colors (no neon green or fuschia) and stick with only one color at most on your resume. The color should also only be applied to the headings and/or decorative lines that separate the categories.
 
-On a related note, do NOT add a picture of yourself (or any pictures at all). While some countries encourage this, profile pictures on resumes in the U.S. can often get your resume thrown out due to HR departments’ concern about bias and discrimination. Pictures can also mess with Applicant Tracking Systems (ATS) that recruiters often use.
+### Photos
+
+❌ Don’t include any photos! In the U.S., resume photos can lead to bias concerns and may cause your resume to be rejected or misread by ATS systems.
 
 ![](https://resumeworded.com/assets/images/resume-guides/how-to-images/ats-template-simple.png?job-title=data-analyst)
 
@@ -63,25 +75,30 @@ On a related note, do NOT add a picture of yourself (or any pictures at all). Wh
 The majority of people read from top to bottom, and from left to right. Therefore, it's important to showcase your most attractive and most relevant information first. Here's an example of how to order your resume:
 1. Contact information
 2. Summary
-3. Skills
-4. Projects (if any)
-5. Experience or education (whichever is going to be most attractive)
-6. Experience or education (whichever you didn't list first)
+3. Skills / Experience / Projects / Education (most relevant section first).
 
 Typically, your resume’s experience section should be listed reverse chronologically by section (most recent to least recent). In rare cases, you may want to break this rule if something else is more relevant, but this can get tricky – when in doubt, come talk to us!
 
+For those of you who are newer to the tech field, your skills and projects are most likely going to be the most relevant, technical part of your resume when applying for a tech role. Therefore, these sections should go above the Experience or Education. 
+
+However, for others, you may have a recent and relevant degree or a current job that is related to your target field, in which case you may want to have the Experience or Education sections first.
+
+To decide, always ask yourself - what is most relevant to the job I'm applying for?
+
 ### Consistency
-One of the most common resume pitfalls is a lack of consistency. Unfortunately, a messy resume is an easy way to lose a job before ever being considered.
+A messy resume is an easy way to lose a job before ever being considered. So, whatever you choose to do, be as consistent and detail-oriented as possible. For example:
 
-So, whatever you choose to do, be consistent and as detail-oriented as possible. For example:
+* If one of your resume bullets has a period at the end, they need to all have periods at the end.
 
-* If one of your resume bullets has a period at the end, they need to all have periods at the end. 
 * If you use 14 pt font for your first section title, all of your section titles should be that size as well.
+
 * If your top margin is 0.8”, your bottom margin should also be 0.8.”
+
 * If one of your bullets is aligned slightly differently than the others, take the time to fix it.
+
 * If one of your dates is written out (e.g. October 2024) and the other one is written as numbers (e.g. 10/2024), you need to pick one and be consistent throughout.
 
-Review your typefaces, font sizes, heading styling and formatting, margin alignments, dates, and bullet point styles. Ensure that all of the styles you apply are consistent throughout your resume. 
+Review your typefaces, font sizes, heading styling and formatting, margin alignments, dates, and bullet point styles. Ensure that all of the styles you apply are **consistent** throughout your resume.
 
 ## Resume Content
 
@@ -91,11 +108,14 @@ Let's start filling in blanks in your resume template! Although every resume is 
 Start with the easiest section! Using the template you've chosen, fill in your contact information at the top of your resume. 
 
 This should include:
-* Your first and last name (this is what you choose to go by or what you want to be called - it does NOT need to be your legal name)
-* Your city and state of residence (but not your full address!)
-* Your phone number
-* Your email address. This email address should be a professional one, meaning that it includes some version of your name and has no reference to personal or unprofessional information. Gmail is recommended over older emails like AOL or Hotmail.
-* The URL to your LinkedIn, personal website or portfolio, and/or GitHub profile. 
+
+* Your name (what you go by or want to be called – this does NOT need to be your legal name)
+* City, State (but not full address - no one needs this anymore, and it helps protect your privacy to leave it off)
+* Phone number 
+* A professional email (name-based, no personal or unprofessional nicknames; Gmail is preferred over AOL, Hotmail, or Yahoo)
+* Links to LinkedIn, portfolio/website, and/or GitHub if you have them.
+
+![alt](https://www.resumego.net/wp-content/uploads/contactinfo.png)
 
 ### Skills
 Next, fill in your Skills section with a list of 6 to 12 of your top relevant skills, ordered from most relevant to least. This section should contain:
@@ -103,15 +123,27 @@ Next, fill in your Skills section with a list of 6 to 12 of your top relevant sk
 * All technical software, frameworks, or other tools that may be relevant (e.g. GitHub).
 * Non-technical skills are optional, but if they are listed, they should be after the technical skills. 
 
+![alt](https://resumeworded.com/blog/content/images/2021/12/Infograph---skills.jpg)
+
+Avoid just listing soft skills on your resume like "communication" or "teamwork", and instead demonstrate and prove that you have that skill through your resume bullets. For example:
+
+![](https://lh5.googleusercontent.com/o_LFPNwlNUMq7f7UneBYY6eRt90q7Ag3oNzDMKKf4iN-ULRiUOjDrE7u_8B1xtJUTlmCNK_N9rEmzLU-foZSC4bcsXe-KT5iR4iqOySw9ZhMhcGBNIB955bIgaS8_t8uhF3Ja_zN)
+
 ### Education
 For a general guide, the education section should include any undergraduate and graduate degrees as well as _relevant_ certifications or courses.   
 
 For each entry, include the following: 
-* The type of degree that you earned (Associate, Bachelor, Masters, etc.) and the major topic of your study 
-* The school or organization name 
-* The years that you studied at that school or just the year that you graduated (if it's been more than 10 years, you don't need to include dates)
-* Your GPA, if you graduated less than 3 years ago AND it's a 3.5 or above. 
-* Any _relevant_ awards, honors, fellowships, or classes
+* Include degrees (even non-technical), plus relevant certificates or courses. For each entry, list:
+
+* Type of degree (Associate, Bachelor, Masters, etc.) and the major topic of your study
+
+* School/organization
+
+* Year you graduated or received degree (if it's been more than 10 years, do not include any date at all)
+
+* GPA (only if <3 years since graduating and 3.5+)
+
+* Any relevant awards, honors, fellowships, or classes
 
 For example, your Code the Dream certificate could look something like this on your resume:
 
@@ -127,6 +159,31 @@ Or if you’d like to conserve space:
 > **Software Development** (JavaScript, Ruby on Rails) | Code the Dream | 2022 - 2024
 
 ### Experience
+
+What counts as “experience” on your resume? Experience can include:
+
+* Paid jobs (either full time or part time)
+
+* Contract jobs or freelancing
+
+* Volunteering 
+
+* Paid or unpaid internships or apprenticeships
+
+* Projects (through CTD, school, or on your own)
+
+Honestly, almost anything can be counted as experience as long as it proves AT LEAST one of the things listed below:
+
+1. You have relevant experience or skills for this job.
+
+2. You have valuable experience or skills for this job.
+
+3. You don't just do your job – you exceed expectations and achieve results.
+
+**Everything on your resume needs to prove at least 1 of these things.** 
+
+If it includes all 3 of these things, it should _definitely_ be on your resume! 
+
 The purpose of your experience section is twofold. You want to show employers two things:
 * You have relevant and transferable experience
 * That you don't just do your job — you get results
@@ -139,19 +196,89 @@ For each past job, include the following information:
 * The dates that you worked that job
 * A bulleted list that highlights three or four of your accomplishments
 
-When developing the rest of your bullet points, consider the following information: 
+### Resume Bullets
 
-* **Action Verbs:** Begin each bullet with an action verb, like developed, created, led, or managed. Avoid vague and passive verbs like "worked," or "was responsible for." You can visit [this list of action verbs](https://www.themuse.com/advice/185-powerful-verbs-that-will-make-your-resume-awesome) to see more examples, but it's also fine to leave this for next week.
+Your Experience section is supported by bullets. 
 
-* **Order**: Your first bullet should provide the most basic and necessary information (For work experiences, what did you spend most of your time doing and for what purpose? For projects, what were you creating and what languages did you use?)
+**Must-Follow Rules about Bullets (hard rules!)**
 
-* **No personal pronouns**: Avoid pronouns like I, she, he, they, me, etc. 
+* Use bullets, not paragraphs – bullets are easier to skim quickly!
 
-* **Tense**: Use present tense for current jobs and responsibilities and past tense for former jobs and things you have already accomplished.
+* Each bullet should be at least half of 1 line – if it’s shorter, add detail, combine it with another bullet, or remove it.
 
-* **Achievement & Results:** For your subsequent bullets, focus on what you achieved in your results, not what you were assigned. Examples are provided in the pictures below.
+* Each bullet should be no more than 2 lines – if it’s longer, shorten it or split it into 2 bullets.
 
-* **Quantify**: Try to add numbers to your bullets when possible. Quantifying your work helps highlight the importance of certain outcomes or tasks. We will discuss this in more detail next week, so don't worry about it as much for now.   
+**General Guidelines about Bullets (subjective, soft rules)**
+
+* Your first bullet of each experience should explain the big picture / context / main role of what you did. 
+
+* Later bullets should show relevant skills, tools, and/or results and include impressive numbers when possible.
+
+* You do NOT need to have the same number of bullets for each experience. 
+
+* Use more bullets when the role is very relevant, impressive, OR lasted for several years – the more bullets, the more important it should be!
+
+* Aim for around 2 to 6 bullets for each experience.
+
+* Your bullets should show impact, not just a list of tasks.
+
+How do you make your bullets “impressive” or eye-catching in a good way? Here’s how!
+
+### Making Bullets Sound Impressive
+
+Each bullet should follow a specific formula of 3 parts:
+
+1. Action Verb – the first word of the bullet
+
+2. Task or Project – what you did
+
+3. Metric or Results – the impressive part!
+
+Here’s an example of this formula below:
+
+![alt](https://resumeworded.com/assets/images/how-to-write-bullet-type-1.png)
+
+**TIP:** Some resume writers say that starting with the Metric or Result can be even better when you're able to word it that way! See these examples:
+
+"Achieved an 80% reduction in preparation time of standard client materials by creating a performance reporting template" 
+
+"Generated 70% more leads via email capture forms by overhauling Resume Worded's website in a redesign of its landing pages..."
+
+Let's break it down further!
+
+### The Bullet Formula
+
+**Action Verb** 
+For each bullet, make sure that they are starting with a unique action verb, like developed, created, led, or managed.
+
+* Try to avoid using the same verb more than once if possible.
+
+* Visit [this list of action verbs](https://www.themuse.com/advice/185-powerful-verbs-that-will-make-your-resume-awesome) to see more examples.
+
+* Avoid weak or vague verbs like worked, was responsible for, or helped.
+
+**Order of Bullets** 
+Your first bullet should provide the most basic and necessary information. 
+
+* For work experiences, what did you spend most of your time doing and for what purpose? 
+* For projects, what were you creating and what languages did you use?
+
+**No personal pronouns**: 
+Avoid pronouns like I, she, he, they, me, etc. 
+
+**Verb Tense**
+Use present tense for current jobs and responsibilities and past tense for former jobs and things you have already accomplished. 
+
+For example, if it is a job or project you're currently working in, you would start your bullet with "Develop and maintain a web application..." but if it's a job you've left or a project you've completed, you would start your bullet with "Developed and maintained application..."
+
+**Bullet Length**
+Remember that recruiters only look at resumes for ~6 seconds. So your resume must be easy to skim! Keep your bullets concise, and no longer than 2 lines at most.
+
+**Metric, Achievement, or Result** 
+For your subsequent bullets, focus on what you achieved in your results, not what you were assigned. Examples are provided in the pictures below.
+
+**Quantify** 
+Try to add numbers to your bullets when possible. Quantifying your work helps highlight the importance of certain outcomes or tasks. We will discuss this in more detail next week, so don't worry about it as much for now.   
 
 Examples are the easiest way to illustrate these ideas, so here are a few below:
 
@@ -160,6 +287,34 @@ Examples are the easiest way to illustrate these ideas, so here are a few below:
 ![](https://resumeworded.com/assets/images/resume-guides/bullet-point-samples/entry-level-software-developer.jpeg)
 
 Video: https://www.youtube.com/watch?v=cfaeND8Qmuo&t=17s 
+
+What can you quantify in terms of the work you did? 
+
+Ask yourself these questions below about each bullet to see what numbers you can add:
+
+* Did you increase efficiency or productivity? Calculate the percentage! 
+
+**(e.g. Reduced webpage loading time by 25%...)**
+
+* How many people did you support or serve? 
+
+_(e.g. Supported 100+ users by troubleshooting...)_
+
+* Did you work with or manage a certain number of team members or employees? 
+
+_(e.g. Collaborated with 3 other team members to...)_
+
+* Did you implement new ideas or processes for the company or project? What was the impact? 
+
+_(e.g. Streamlined documentation process by 30% by initiating a new system that...)_
+
+* Did you work with a budget or increase profitability? 
+
+_(e.g. Saved the organization 0k by finding an alternative solution to...)_
+
+* Were you promoted or did you win an award? 
+
+_(e.g. Promoted within 6 months from Associate to Software Engineer due to strong performance and organizational impact...)_
 
 ### Projects
 List the project(s) you have contributed to! This includes your practicum project, any previous coding projects from school or work, and even personal coding projects you've worked on in your free time (as long as they're professional and relevant of course).
@@ -200,13 +355,31 @@ The STAR method is also a helpful way to list information, which is an abbreviat
 * Result: The outcome of your actions (preferably with a quantifiable impact) 
 
 ### Resume Summary
-After your contact information, you should include a paragraph that briefly tells employers who you are and what skills you offer. Writing a summary is tricky, so we suggest leaving it for last! We'll also be going over how to customize your resume summary next week, so feel free to leave it blank for now.
+
+After your contact information, there is often a Summary paragraph that briefly tells employers who you are and what skills you offer. 
+
+A resume summary is typically optional, not required. However, a summary can help if:
+
+* You are changing careers
+
+* You have very little relevant experience
+
+* You need to explain your story (e.g. long gaps, many unrelated jobs, an unconventional background, etc.)
+
+Since most of you fall into these categories, a summary should most likely be included on your resume if you have room for it, so here is how to write one.
+
+**Resume Summary Formula**
+
+> Adjective(s) + Job Title + Your Experience. [Describe how you can help the employer/company]. [Provide at least one top relevant achievement or qualification].
+
+Writing a summary is tricky, so we suggest adding everything else on your resume first and coming back to write the summary as the last thing to add.
 
 To create your summary, you should do the following steps:
 * Describe yourself using the title of the job that you're applying to.
-* List your relevant experience, qualifications, and skills.
-* Highlight some relevant achievement that is interesting or transferable about your background.
+* List your most relevant experience, qualifications, and skills.
+* Highlight your most relevant achievement that is interesting or transferable about your background.
 * Don't use personal pronouns (such as I, s/he/they, and my). 
+* Keep it 2 to 5 lines max.
 
 This focuses your resume and immediately communicates to employers that it's worthwhile for them to continue considering you. Here's are some examples below:
 
@@ -216,38 +389,7 @@ This focuses your resume and immediately communicates to employers that it's wor
 
 ![](https://uploads-kickresume-com.s3.amazonaws.com/editor-uploads/2024/02/12/content-manager-resume-summary-examples.png)
 
-At this point, you should have a rough draft of your resume!
-
-## Strengthening Your Resume
-
-Now that you have a rough draft of your resume, it's time to put on the finishing touches to polish it up and make sure your resume stands out.
-
-### Bullets
-
-Work on rewording your bullets so that they follow this general formula:
-![](https://resumeworded.com/assets/images/how-to-write-bullet-type-1.png)
-
-**Note**: Some resume writers say that _starting_ with the Metric or Result can be even better when you're able to word it that way! For example, "Achieved an 80% reduction in preparation time of standard client materials by creating a performance reporting template" or "Generated 70% more leads via email capture forms by overhauling Resume Worded's website in a redesign of its landing pages..."
-
-**Let's break each section down in more detail:**
-
-**Action Verbs:** For each bullet, make sure that they are starting with a unique action verb, like developed, created, led, or managed. 
-* Try to avoid using the same verb more than once if possible. 
-* Visit [this list of action verbs](https://www.themuse.com/advice/185-powerful-verbs-that-will-make-your-resume-awesome) to see more examples.
-
-**Metric or Result:** As you may have noticed, several of these strong bullets include numbers. What can you quantify in terms of the work you did? Ask yourself these questions below about each bullet to see what numbers you can add:
-* Did you increase efficiency or productivity? Calculate the percentage! (e.g. Reduced webpage loading time by 25%...)
-* How many people did you support or serve? (e.g. Supported 100+ clients by troubleshooting...)
-* Did you work with or manage a certain number of team members or employees? (e.g. Collaborated with 3 other team members to...)
-* Did you implement new ideas or processes for the company or project? What was the impact? (e.g. Streamlined documentation process by 30% by initiating a new system that...)
-* Did you work with a budget or increase profitability? (e.g. Saved $X by...)
-* Were you promoted or did you win an award? (e.g. Promoted within 6 months to Manager-level due to strong performance and organizational impact...)
-
-**Length:** Remember the golden rule of how resumes should look - they must be easy to skim! Keep your bullets concise, and no longer than 2 lines at most. 
-
-**Skills:** Avoid just listing soft skills on your resume, and instead demonstrate and prove that you have that skill through your resume bullets. For example:
-
-![](https://lh5.googleusercontent.com/o_LFPNwlNUMq7f7UneBYY6eRt90q7Ag3oNzDMKKf4iN-ULRiUOjDrE7u_8B1xtJUTlmCNK_N9rEmzLU-foZSC4bcsXe-KT5iR4iqOySw9ZhMhcGBNIB955bIgaS8_t8uhF3Ja_zN)
+At this point, you should have a full draft of your resume!
 
 ## Customizing Your Application
 
@@ -305,7 +447,7 @@ You can also plug keywords into your Summary as well.
 
 ![](https://github.com/Code-the-Dream-School/React-Node-Practicum/blob/images/Resume%20Summary%20Formula.PNG?raw=true)
 
-Keep your summary around 3-6 lines long, and make it as relevant and specific to the job as you can. To read more on resume summaries, visit [https://novoresume.com/career-blog/resume-summary](https://novoresume.com/career-blog/resume-summary)
+Keep your summary brief, and make it as relevant and specific to the job as you can. To read more on resume summaries, visit [https://novoresume.com/career-blog/resume-summary](https://novoresume.com/career-blog/resume-summary)
 
 # You Made It To the End!
 Give yourself a big pat on the back for completing your resume! Your resume is the biggest piece of the job searching puzzle, so this is a huge achievement. But know that none of this is set in stone! Your resume should be a living document that grows and changes with you -- keep it updated every time you learn a new skill, gain a new certification, and _definitely_ when you land a new job!
