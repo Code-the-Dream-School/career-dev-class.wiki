@@ -1,14 +1,14 @@
 Total time to complete: 5 to 10 hours
 
 # **[Recorded Video](https://www.youtube.com/watch?v=_HM3-TH3RLk&list=PLYvE5YXWTfw9-_yq3le-MK0MLEeGRqZl2&index=4)**
-_(46 minutes)_
+_(Video Length: 46 minutes)_
 
 This video is a recording of our most recent workshop on this topic. It covers many of the same ideas, but not all of the examples and details included in the written content below.
 
 It’s mainly here for those who prefer learning through video or audio. Hearing concepts explained in different ways can really help with retention. However, be sure to read the full guide below so you don’t miss anything important.
 
 # Part 1: Understanding Yourself 
-_(2-4 hours)_
+_(Part 1 Estimated Time to Complete: 2-4 hours)_
 
 Before diving into job boards, take time to understand your strengths, interests, and values. It helps you:
 
@@ -110,7 +110,7 @@ If you need ideas, check out the examples below.
 * Organization: Keeping track of information and tasks in a structured manner.
 
 # Part 2: Understanding The Job Market
-_(3-5 hours)_
+_(Part 2 Estimated Time to Complete: 3-5 hours)_
 
 Now that you have a better understanding of your own strengths and interests, it's time to shift our focus from internal to external. What career options are out there? What are the jobs and organizations available? Is your dream job realistic or would you need to consider more education, skill-building, or experience before that can happen?
 
