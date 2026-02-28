@@ -10,6 +10,44 @@ It’s mainly here for those who prefer learning through video or audio. Hearing
 
 If you are starting from scratch, focus on putting together a resume _draft_ first. Get all the information on the page first. We'll worry about the details and aesthetics later!
 
+## Resume Strategy
+
+For most of you, it will be beneficial to have at least 2 copies of your resume (maybe more for those of you who are applying to different types of jobs!).
+
+**1. The Long Resume**
+
+The first copy of your resume is what we’ll call the “long” one or your “master” resume. This is a comprehensive document (often 2-4 pages) where you keep everything you’ve done – every project, every job duty, every accomplishment, every technical skill. 
+
+Think of it as your personal **“resume library.”** You should NOT send this version to employers, but it’s your source of truth. It saves you from forgetting details later and makes tailoring easier.
+
+**2. The 1-Page Resume**
+
+The second copy is a **1 page,** shorter, targeted version. This should usually only be 1 page, especially for entry-level roles. For that version, you:
+
+Select only the experiences, projects, and skills that directly match the job description.
+
+Reorder things so the most relevant information is near the top.
+
+Edit your resume to emphasize the most relevant results and technologies that matter most for that employer. 
+
+Why This Works:
+
+The master copy means you can always go back, pull out the most relevant parts, and repurpose them quickly.
+
+Employers only spend ~6 seconds scanning each resume, so a 1-page focused resume makes it easy for them to see you’re a strong match.
+
+Different jobs emphasize different skills (e.g., frontend vs. backend), and tailoring can make you seem more relevant.
+
+In Summary:
+
+If you are applying to mainly 1 type of job (e.g. Web Developer), you probably only need 1 version of your resume. → Focus on The 1-Page Resume.
+
+If you are applying to potentially 2 or more types of jobs (e.g. Web Developer AND Project Manager), you’re going to need at least 2 different types of resumes. → Focus on creating multiple versions of The 1-Page Resume, so you end up with “The 1-Page PM Resume” and “The 1-Page Frontend Resume.”
+
+
+***
+
+
 ## What are Applicant Tracking Systems (ATS)?
 
 As we start to create your resume, it's helpful to discuss in more detail what Applicant Tracking Systems are, how they work, and why they're important. 
@@ -152,7 +190,6 @@ For example, your Code the Dream certificate could look something like this on y
 > * Backend Development Certificate (Node.js, SQL)
 > * Frontend Development Certificate (React)
 > * Advanced Practicum Certificate (MERN, JavaScript, HTML, CSS)
-
 
 Or if you’d like to conserve space:
 
@@ -370,7 +407,11 @@ Since most of you fall into these categories, a summary should most likely be in
 
 **Resume Summary Formula**
 
-> Adjective(s) + Job Title + Your Experience. [Describe how you can help the employer/company]. [Provide at least one top relevant achievement or qualification].
+`Adjective(s) + Job Title + Your Experience. [Describe how you can help the employer/company]. [Provide at least one top relevant achievement or qualification].`
+
+**Example:**
+
+![](https://github.com/Code-the-Dream-School/React-Node-Practicum/blob/images/Resume%20Summary%20Formula.PNG?raw=true)
 
 Writing a summary is tricky, so we suggest adding everything else on your resume first and coming back to write the summary as the last thing to add.
 
@@ -388,6 +429,8 @@ This focuses your resume and immediately communicates to employers that it's wor
 ![](https://uploads-kickresume-com.s3.amazonaws.com/editor-uploads/2023/12/07/product-designer-resume-summary-examples.png)
 
 ![](https://uploads-kickresume-com.s3.amazonaws.com/editor-uploads/2024/02/12/content-manager-resume-summary-examples.png)
+
+To read more on resume summaries, visit [https://novoresume.com/career-blog/resume-summary](https://novoresume.com/career-blog/resume-summary)
 
 At this point, you should have a full draft of your resume!
 
@@ -434,20 +477,6 @@ For your Skills section, you can plug in the keywords that you may not have incl
 ![](https://resumeworded.com/blog/content/images/2022/05/areasofexpertise-exec-skills-1.png)
 
 **NOTE**: Same rule as before with bullets - **no list should be longer than 2 lines.** If it's longer than 2 lines, you need to make more categories for your skills to make it more readable.
-
-### Summary
-
-You can also plug keywords into your Summary as well.
-
-**Resume Summary Formula**
-
-`Adjective(s) + Job Title + Your Experience. [Describe how you can help the employer/company]. [Provide at least one top relevant achievement or qualification].`
-
-**Example:**
-
-![](https://github.com/Code-the-Dream-School/React-Node-Practicum/blob/images/Resume%20Summary%20Formula.PNG?raw=true)
-
-Keep your summary brief, and make it as relevant and specific to the job as you can. To read more on resume summaries, visit [https://novoresume.com/career-blog/resume-summary](https://novoresume.com/career-blog/resume-summary)
 
 # You Made It To the End!
 Give yourself a big pat on the back for completing your resume! Your resume is the biggest piece of the job searching puzzle, so this is a huge achievement. But know that none of this is set in stone! Your resume should be a living document that grows and changes with you -- keep it updated every time you learn a new skill, gain a new certification, and _definitely_ when you land a new job!
