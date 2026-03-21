@@ -1,6 +1,19 @@
 # Overview
+
 ⏱ Total Time: ~5 hours
 
+🎥 Watch workshop (optional, 50 min)
+
+✍️ Write a basic cover letter (use a simple template)
+
+🌐 Build or update your LinkedIn profile
+
+🧠 Learn how to present your personal brand online
+
+🤝 Start growing your network (connect + engage)
+
+🎯 Goal:
+By the end, you’ll have a complete LinkedIn profile and a reusable cover letter template to support your job applications.
 
 ***
 
