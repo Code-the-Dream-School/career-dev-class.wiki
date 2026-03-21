@@ -1,5 +1,7 @@
 # Job Searching
 
+_Total Time Estimate: Up to You!_
+
 🔍 Where to Find Jobs
 
 🎯 How to Apply Strategically
