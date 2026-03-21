@@ -2,11 +2,11 @@
 
 _Total Time: 3-5 hours_
 
-📚 Before the Interview
+📚 Before the Interview: How to Prepare
 
-🎤 During the Interview
+🎤 During the Interview: How to Act
 
-✉️ After the Interview
+✉️ After the Interview: How to Follow Up
 
 🛠️ Mock Interview Resources
 
