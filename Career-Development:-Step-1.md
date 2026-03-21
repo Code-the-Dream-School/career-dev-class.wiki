@@ -1,6 +1,6 @@
 # Overview
 
-Total Time: ~5 hrs total
+_Total Time: ~5 hrs total_
 
 🎥 Watch intro workshop (optional, 46 min)
 
