@@ -2,11 +2,17 @@
 ⏱ Total Time: ~5–10 hours
 
 🎥 Watch resume workshop (optional, 51 min)
+
 🧱 Create your resume draft (get everything on the page)
+
 ✂️ Turn it into a 1-page, targeted resume
+
 🧠 Learn how resumes are scanned (ATS basics)
+
 🛠 Add key sections: skills, projects, experience, education
+
 ✍️ Write strong bullet points (action + impact)
+
 🎯 Customize your resume using job description keywords
 
 **Goal:**
