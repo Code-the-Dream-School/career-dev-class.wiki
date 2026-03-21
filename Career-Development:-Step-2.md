@@ -1,11 +1,16 @@
 # Overview
-⏱ Total Time: ~5 hours
+Total Time: ~5 hours
 
 🎥 Watch resume workshop (optional, 51 min)
+
 🧠 Resume Strategy: Long Version vs. 1-page Version
+
 ✂️ Formatting Basics: Making It ATS-friendly
+
 🛠 Resume Sections: What to Include 
+
 ✍️ Bullet Writing: How to Write Strong Bullets 
+
 🎯 Customization: Keywords + Tailoring 
 
 **Goal:**
