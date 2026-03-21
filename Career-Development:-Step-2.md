@@ -1,5 +1,5 @@
 # Overview
-Total Time: ~5 hours
+_Total Time: ~5 hours_
 
 🎥 Watch resume workshop (optional, 51 min)
 
