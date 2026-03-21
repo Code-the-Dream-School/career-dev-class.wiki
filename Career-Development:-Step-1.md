@@ -1,9 +1,16 @@
 # Overview
+
 (~5 hrs total)
 
 🎥 Watch intro workshop (optional, 46 min)
+
 🧠 Part 1: Understanding Yourself (4 tasks, 30 min each)
+
 🌎 Part 2: Understanding the Job Market (4 tasks, 30 min each)
+
+
+***
+
 
 # **[Recorded Video](https://www.youtube.com/watch?v=_HM3-TH3RLk&list=PLYvE5YXWTfw9-_yq3le-MK0MLEeGRqZl2&index=4)**
 _(Video Length: 46 minutes)_
