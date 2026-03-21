@@ -14,7 +14,7 @@ _Total Time: ~5 hours_
 🎯 Customization: Keywords + Tailoring 
 
 **Goal:**
-By the end, you’ll have a complete, 1-page resume draft tailored to the types of roles you want.
+By the end of this section, you’ll have a complete, 1-page resume draft tailored to the types of roles you want.
 
 ***
 
