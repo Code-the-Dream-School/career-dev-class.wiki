@@ -1,6 +1,6 @@
 # Job Searching
 
-_Total Time Estimate: 1-2 hours_
+_Total Time: 1-2 hours_
 
 🔍 Where to Find Jobs
 
