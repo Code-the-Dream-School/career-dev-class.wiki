@@ -1,19 +1,12 @@
 # Overview
-⏱ Total Time: ~5–10 hours
+⏱ Total Time: ~5 hours
 
 🎥 Watch resume workshop (optional, 51 min)
-
-🧱 Create your resume draft (get everything on the page)
-
-✂️ Turn it into a 1-page, targeted resume
-
-🧠 Learn how resumes are scanned (ATS basics)
-
-🛠 Add key sections: skills, projects, experience, education
-
-✍️ Write strong bullet points (action + impact)
-
-🎯 Customize your resume using job description keywords
+🧠 Resume Strategy: Long Version vs. 1-page Version
+✂️ Formatting Basics: Making It ATS-friendly
+🛠 Resume Sections: What to Include 
+✍️ Bullet Writing: How to Write Strong Bullets 
+🎯 Customization: Keywords + Tailoring 
 
 **Goal:**
 By the end, you’ll have a complete, 1-page resume draft tailored to the types of roles you want.
@@ -27,13 +20,11 @@ This video is a recording of our most recent workshop on this topic. It covers m
 
 It’s mainly here for those who prefer learning through video or audio. Hearing concepts explained in different ways can really help with retention. However, be sure to read the full guide below so you don’t miss anything important.
 
-# All About Resumes
-
-If you are starting from scratch, focus on putting together a resume _draft_ first. Get all the information on the page first. We'll worry about the details and aesthetics later!
-
-## Resume Strategy
+# Resume Strategy
 
 For most of you, it will be beneficial to have at least 2 copies of your resume (maybe more for those of you who are applying to different types of jobs!).
+
+**NOTE**: If you are starting from scratch, focus on putting together a resume _draft_ first. Get all the information on the page first. We'll worry about the details and aesthetics later!
 
 **1. The Long Resume**
 
@@ -68,6 +59,7 @@ If you are applying to potentially 2 or more types of jobs (e.g. Web Developer A
 
 ***
 
+# Formatting Basics
 
 ## What are Applicant Tracking Systems (ATS)?
 
@@ -157,6 +149,8 @@ For example:
 * If one of your dates is written out (e.g. October 2024) and the other one is written as numbers (e.g. 10/2024), you need to pick one and be consistent throughout.
 
 Review your typefaces, font sizes, heading styling and formatting, margin alignments, dates, and bullet point styles. Ensure that all of the styles you apply are **consistent** throughout your resume.
+
+# Resume Sections
 
 ## Resume Content
 
@@ -248,7 +242,7 @@ For each past job, include the following information:
 * The dates that you worked that job
 * A bulleted list that highlights three or four of your accomplishments
 
-### Resume Bullets
+# Bullet Writing
 
 Your Experience section is supported by bullets. 
 
@@ -268,7 +262,7 @@ Your Experience section is supported by bullets.
 
 How do you make your bullets “impressive” or eye-catching in a good way? Here’s how!
 
-### Making Bullets Sound Impressive
+## Making Bullets Sound Impressive
 
 Each bullet should follow a specific formula of 3 parts:
 
@@ -287,7 +281,7 @@ Here’s an example of this formula below:
 
 Let's break it down further!
 
-### The Bullet Formula
+## The Bullet Formula
 
 **Action Verb** 
 For each bullet, make sure that they are starting with a unique action verb, like developed, created, led, or managed.
@@ -344,7 +338,7 @@ _(e.g. Saved the organization 0k by finding an alternative solution to...)_
 * Were you promoted or did you win an award? 
 _(e.g. Promoted within 6 months from Associate to Software Engineer due to strong performance and organizational impact...)_
 
-### Projects
+## Projects
 List the project(s) you have contributed to! This includes your practicum project, any previous coding projects from school or work, and even personal coding projects you've worked on in your free time (as long as they're professional and relevant of course).
 
 Projects can be listed under experience or in a separate projects section depending on your actual previous job experience. However, no matter where the projects are listed it is important to include the below items when highlighting your relevant project work: 
@@ -375,7 +369,7 @@ Projects can be listed under experience or in a separate projects section depend
 
 **See here for more examples: [https://resumeworded.com/blog/projects-on-resume](https://resumeworded.com/blog/projects-on-resume)**
 
-### Resume Summary
+## Resume Summary
 
 After your contact information, there is often a Summary paragraph that briefly tells employers who you are and what skills you offer. 
 
@@ -415,7 +409,7 @@ To read more on resume summaries, visit [https://novoresume.com/career-blog/resu
 
 At this point, you should have a full draft of your resume!
 
-## Customizing Your Application
+# Customizing Your Resume
 
 Now that your bullets are polished, let's discuss how to customize your resume for a specific job. While this can take additional time, customizing can sometimes be worth it if it's a job you want very much! 
 
@@ -436,7 +430,7 @@ Some people like to use tricks for this to make it easier or faster, such as:
 * **The Word Cloud Technique**, which you can learn more about here: [https://www.linkedin.com/pulse/cool-resume-hack-analyze-job-descriptions-word-cloud-emily](https://www.linkedin.com/pulse/cool-resume-hack-analyze-job-descriptions-word-cloud-emily)
 * **ChatGPT:** While you could use ChatGPT to write the entire resume, it's typically best if you use ChatGPT as a helpful tool rather than rely on it 100%. One of the best ways to use it without having it write your bullets for you in a robotic way is to copy and paste the job description into ChatGPT and ask it something along the lines of: "Based on this job description, please list the top 20 most relevant and important keywords that the perfect candidate would have for this job."
 
-### Adding Keywords to Your Resume
+## Adding Keywords to Your Resume
 
 Now that you have a list of keywords from the job description, the easiest parts of your resume to add these in are:
 1. Your **Skills** section, 
