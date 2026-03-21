@@ -1,4 +1,5 @@
-# Overview (~5 hrs total):
+# Overview
+(~5 hrs total)
 
 🎥 Watch intro workshop (optional, 46 min)
 🧠 Part 1: Understanding Yourself (4 tasks, 30 min each)
