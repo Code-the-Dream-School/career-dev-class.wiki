@@ -12,8 +12,8 @@ _Total Time: ~5 hours_
 
 🤝 Start growing your network (connect + engage)
 
-🎯 Goal:
-By the end, you’ll have a complete LinkedIn profile and a reusable cover letter template to support your job applications.
+**Goal**:
+By the end of this section, you’ll have a complete LinkedIn profile and a reusable cover letter template to support your job applications.
 
 ***
 
