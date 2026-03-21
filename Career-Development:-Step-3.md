@@ -1,3 +1,9 @@
+# Overview
+⏱ Total Time: ~5 hours
+
+
+***
+
 
 ## [Recorded Video](https://www.youtube.com/watch?v=Ej2NJmPcURY&list=PLYvE5YXWTfw9-_yq3le-MK0MLEeGRqZl2&index=2)
 _50 min_
