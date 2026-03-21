@@ -1,5 +1,7 @@
 # Overview
 
+_Total Time: 3-5 hours_
+
 📚 Before the Interview
 
 🎤 During the Interview
