@@ -1,24 +1,27 @@
 # Job Searching FAQs
 
-Now that you have your resume, LinkedIn, and cover letter template all ready, the next step is to APPLY! Here are some of the most common questions and answers:
+🔍 Where to Find Jobs
 
-## How can I tell if a job is a scam?
+🎯 How to Apply Strategically
 
-In this job market, you are bound to come across or hear from someone about a job posting or interview process that is “too good to be true”. Usually, it is. 
+🧠 Avoiding Job Scams
 
-![](https://media.licdn.com/dms/image/C4D12AQENXZL3i5ejXg/article-cover_image-shrink_600_2000/0/1612634245901?e=2147483647&v=beta&t=d6viTW1v6WO_DP_a6TFKFypM0I_UCfAT_gT5-GgNQk4)
+📊 Tracking your Applications
 
-No company will hire you strictly via email or text-only interviews. No one will. If you do not have at least 1-2 actual conversations with someone at the company, just walk away (virtually). 
+🤝 Recruiters
 
-And yes, just because they have a legit company profile on LinkedIn and a website, and a few blog posts about them, does not mean they are legit. The biggest red flags are:
-1. Non-communication (only via email or text) and almost immediately giving you an offer after a few interactions, and
-2. Asking you to buy a gift card, "return" a bounced check, or other odd requests involving money.
+🎯 Goal:
+Apply consistently and strategically while staying organized, safe, and focused on the right opportunities.
 
-If you are not sure, contact us! We are here to help.
 
-## Where should I look for tech jobs?
+***
 
-You can start by checking the most popular job boards like Indeed, LinkedIn Jobs, Glassdoor, and ZipRecruiter. However, here's a couple more that focus on niche topics:
+
+Now that you have your resume, LinkedIn, and cover letter template all ready, the next step is to APPLY! 
+
+# Where to Find Jobs
+
+First, you can start by checking the most popular job boards like Indeed, LinkedIn Jobs, Glassdoor, and ZipRecruiter. However, here's a couple more that focus on niche topics:
 
 [DiversityWorkers](https://www.diversityworkers.com/) -- A simple job board focused on diversity
 
@@ -44,7 +47,10 @@ You can start by checking the most popular job boards like Indeed, LinkedIn Jobs
 
 [We Work Remotely](https://weworkremotely.com/) -- For remote jobs
 
-## How can I make my job search more effective with keywords?
+
+# How to Apply Strategically
+
+First, you can make your job search more effective with keywords:
 
 Use keywords that match your skills, tech stack, and preferred job titles. For example:
 
@@ -100,12 +106,9 @@ _Please be mindful that backgrounds and years of experience of our CTD alumni va
 * UI/UX Designer
 * Web Designer
 
-
 ## Should I customize my application for each job?
 
-Short answer: Yes. 
-
-Long answer: If you really want the job, it's worth the extra effort. Recruiters and hiring managers are looking through hundreds of applications, so tailoring your materials to make it incredibly clear and obvious that you're a great fit for the job can make a big difference. 
+Review the previous section about Resume Strategy -- if this is High Priority or Medium Priority job, some customization may be worth it. 
 
 Some quick tips in customizing:
 
@@ -119,7 +122,21 @@ Some quick tips in customizing:
 
 * No, really, you need to match the keywords EXACTLY -- do they use the term "Node.js" instead of just "Node?" Change it in your resume to match how they've written it in the job description. ATS can be incredibly narrow in their definition.
 
-## How do I keep track of where I’ve applied?
+# Avoiding Job Scams
+
+In this job market, you are bound to come across or hear from someone about a job posting or interview process that is “too good to be true”. Usually, it is. 
+
+![](https://media.licdn.com/dms/image/C4D12AQENXZL3i5ejXg/article-cover_image-shrink_600_2000/0/1612634245901?e=2147483647&v=beta&t=d6viTW1v6WO_DP_a6TFKFypM0I_UCfAT_gT5-GgNQk4)
+
+No company will hire you strictly via email or text-only interviews. No one will. If you do not have at least 1-2 actual conversations with someone at the company, just walk away (virtually). 
+
+And yes, just because they have a legit company profile on LinkedIn and a website, and a few blog posts about them, does not mean they are legit. The biggest red flags are:
+1. Non-communication (only via email or text) and almost immediately giving you an offer after a few interactions, and
+2. Asking you to buy a gift card, "return" a bounced check, or other odd requests involving money.
+
+If you are not sure, contact us! We are here to help.
+
+# Tracking Your Applications 
 
 Think of your job search like a detective case — you’re collecting clues (job postings), following leads (applications), and making sure no suspect (employer) slips through the cracks.
 
@@ -131,7 +148,7 @@ If you don’t track your applications, here’s what can happen:
 
 Tracking your applications isn’t optional — it’s absolutely _essential_ if you want to stay organized, follow up like a pro, and avoid embarrassing mix-ups.
 
-### Two easy ways to track your job search:
+## Two easy ways to track your job search:
 
 1. **Google Sheets**
 
@@ -160,7 +177,7 @@ _Bonus: You can sort and filter your spreadsheet to focus on the hottest leads._
 
 **HOT TIP:** Whether you use Google Sheets, Huntr, or even Jira, update your tracker every time you apply. Think of it as logging a new “case file” in your investigation — because when you land that interview, you’ll want all your intel in one place!
 
-## Should I use a recruiter?
+# Recruiters
 
 Recruitment agencies vary wildly in quality, and their usefulness varies from location to location. Keep in mind that you are a product to them; their business model is to throw as many viable bodies at their client as acceptable in the hope one sticks.
 
@@ -175,3 +192,6 @@ Network: Engage with recruiters and developers on LinkedIn.
 Follow up: If you haven’t heard back after 1–2 weeks, send a polite email or LinkedIn message.
 
 Keep learning: Stay sharp by working on small projects, algorithms, or open-source contributions while you search.
+
+**Remember:**
+Most candidates only meet about 60–70% of the qualifications at most. These job postings are employers searching for their "dream" candidate - they don't expect to hire someone with everything listed, and they're a LOT more flexible than you might think. You won't know unless you try, so apply!
