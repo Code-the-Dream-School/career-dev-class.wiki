@@ -8,8 +8,6 @@ _Total Time: ~5 hours_
 
 🌐 Build or update your LinkedIn profile
 
-🧠 Learn how to present your personal brand online
-
 🤝 Start growing your network (connect + engage)
 
 **Goal**:
@@ -27,7 +25,37 @@ It’s mainly here for those who prefer learning through video or audio. Hearing
 
 # Cover Letters
 
-Cover letters are usually optional, but if you're a decent enough writer and are interested enough in the job, you should write one because it can often be enough to push you over the edge. Plus, if you already have a template, it shouldn't take much more time or effort.
+## When You SHOULD Write a Cover Letter
+
+Write one when it meaningfully increases your odds! Cover letters are usually optional, but if you're a decent enough writer and are interested enough in the job, you should write one because it can often be enough to push you over the edge. Plus, if you already have a template, it shouldn't take much more time or effort.
+
+### High Priority (always write one)
+
+* When you meet 70–90% of the requirements
+* When you have a referral
+* When you really like the company or job
+* Smaller companies (under ~100 employees)
+* Startups
+* Mission-driven orgs (like tech-for-good organizations, nonprofits, etc.)
+
+These companies typically care more about motivation and communication, not just your experience/skills.
+
+### Medium Priority (write if you have time)
+
+* When you meet 60–70% of the requirements
+* Roles that you feel curious about – you’d accept the job but it’s not top priority (yet!)
+* When you really want to explain a gap or career change
+
+### Low Priority (skip it)
+
+* When you meet 30-60% of requirements 
+* The application is already going to take longer than 3 min
+* Roles that you feel on the fence about – you’d maybe accept the job but you have some questions first
+* Huge corporations
+
+For these types of jobs, volume matters more than customization.
+
+## Cover Letter Template
 
 To craft a basic cover letter, see the example here: 
 
@@ -76,7 +104,7 @@ Once you have a profile, you can use LinkedIn to do the following job-searching 
 * Get recruited 
 
 ## LinkedIn Profile Sections
-Happily, because LinkedIn profiles are similar to resumes, you're able to copy and paste a lot of the information that's on your resume, which makes creating a profile easy. There are, however, some additional components and considerations, which you can review below.
+Luckily, because LinkedIn profiles are similar to resumes, you're able to copy and paste a lot of the information that's on your resume, which makes creating a profile easy. There are, however, some additional components and considerations, which you can review below.
 
 ### Custom URL
 When polishing your LinkedIn profile, the first thing to do is create a customized URL for your profile. Customized URLs look **cleaner** on your resume and **make it easier for employers to find your profile.**
@@ -147,9 +175,130 @@ Since you're probably new to your chosen field, having someone vouch for you can
 
 Your **mentor** is a good person to ask for a recommendation because they can verify that you've mastered the skills of your program before you graduate. A **peer** who you've collaborated with on a project, or someone who can speak to your professional skills, may also be good people to ask.
 
+# Leveraging Your LinkedIn Profile
+
+So you’ve built a solid LinkedIn profile—congrats! 🎉 Now what? Having a polished profile is just step one. The real magic of LinkedIn comes from using it as a networking and job-searching tool. Here’s how to take your LinkedIn presence to the next level:
+
+## Who to Connect With
+This has been mentioned before, but continue building your network! Aim for quality + relevance:
+
+Fellow CTD alumni, apprentices, and students – You’re growing together, and they may hear about opportunities before you do.
+
+Mentors and Instructors – They can endorse your skills and may know hiring managers.
+
+Developers at your Dream Companies – Even if you don’t know them personally, many devs are open to connecting and sharing advice.
+
+Recruiters who Hire for Tech Roles – They often post about openings before they hit job boards.
+
+Guest Speakers, Interviewers, and Employers – Follow up with guest speakers, interviewers, and volunteers after you meet with them by connecting with them on LinkedIn!
+
+## How to Reach Out 
+
+You only need to include a message if you’re not sure they’ll accept because they don’t know who you are. Keep it short, polite, and specific. Here are a few templates:
+
+**General Connection Request:**
+
+> Hi [Name], I’m a [React/Node/etc.] developer from Code the Dream. I love your work at [Company] and would love to connect!
+
+**Reaching Out to Alumni:**
+
+> Hi [Name], I see you’re also a CTD alum. I’m starting my career in web development and would love to connect and learn about your experience.
+
+**Asking for Advice (do NOT ask for a job directly):**
+
+> Hi [Name], I’m a [React/Node/etc.] developer from Code the Dream and I noticed you’ve worked at [Company]. If you’re open to it, I’d love to ask 1–2 quick questions about your career path.
+
+**QUICK NOTE ABOUT NETWORKING**
+The strongest connections usually come from people you already know!
+
+It’s tempting to think networking only happens when you reach out to strangers on LinkedIn, but in reality, your warm network (e.g. friends, family, classmates, former coworkers, instructors, mentors) is your best starting point. These people already know and trust you, and they’re more likely to respond, recommend you, or introduce you to others.
+
+**Why This Works:**
+Many jobs come from “hidden networks.” Even if your family member isn’t in tech, they might know someone who is. A single introduction could lead to your first informational interview, then a referral, then an interview at a company.
+
+## How to Tap Into Your Warm Network
+
+**Tell people what you’re looking for.**
+Don’t keep your job search a secret. Share something like:
+
+> “I’ve just finished training as a web developer and I’m looking to connect with people in tech. If you know anyone who works in software development or related fields, I’d love to chat with them and hear about their experience.”
+
+**Ask for informational interviews, not jobs.**
+The goal is to learn, not to put pressure on anyone to hire you. Say:
+
+> “I’d love to set up a quick 20-minute call to hear about what it’s like working in your role and how you got started.”
+
+**Leverage introductions.**
+If your cousin knows a friend who’s a software engineer, ask if they’d be willing to introduce you. That warm introduction makes your message more likely to get a “yes.”
+
+**Keep it low-stakes.**
+Emphasize that you’re looking for insight and advice, not a favor. People love sharing their career stories, and many are happy to help a beginner.
+
+**Example Outreach to Friends & Family:**
+Text/Email to a Friend or Relative:
+
+> Hey [Name], I’m finishing up my apprenticeship, and I’m starting to look for a new full-time web developer role. Do you know anyone working in tech who might be open to a short chat about their experience?
+
+Follow-Up if They Say Yes:
+
+> Thanks so much for connecting me! I’ll reach out to [Person] and keep you posted. I really appreciate the intro.
+
+## Join the Right Groups
+LinkedIn groups can help you find support, opportunities, and conversations in tech. Start with the Code the Dream Career Community LinkedIn group here: https://www.linkedin.com/groups/13297109/ 
+
+Then, look for groups like:
+
+* “Web Developers” or “Frontend Developers” groups
+
+* Tech meetups in your city (search “[City] Developers” or “Tech in [City]”)
+
+* Job-seeker groups for new grads and juniors
+
+* DEI-focused groups like “Women Who Code” or “Black Tech LinkedIn” if that resonates with you
+
+Don’t just join – try to comment, ask questions, and share resources without dominating the conversation or taking up too much space. That’s how people remember you in a positive way!
+
+## Share Content to Stay Visible
+Posting regularly can get you on recruiters’ radar. A few easy ideas:
+
+Share someone else’s post that you thought was interesting.
+
+Celebrate milestones (“Finished building my first full-stack app—big thanks to my mentors!”).
+
+Share a link to a project you built, with a short reflection on what you learned.
+
+## Use Job Search Features
+Set your profile to “Open to Work.”
+
+Use job alerts for roles like Frontend Developer, Junior Software Engineer, Full Stack Developer. 
+
+You can use LinkedIn to find jobs, but always apply on the company website when possible!
+
+## Other Job Seekers Tricks
+
+* Set your location to as large of an area as possible (e.g. instead of “Austin, TX,” select “Greater Austin Area”).
+
+* Customize your headline: Instead of just “Web Developer,” try “Entry-Level Web Developer | React & Node | Passionate About Accessible Design.”
+
+* Ask for recommendations from mentors, instructors, or teammates from projects.
+
+* Endorse others’ skills—you’ll often get endorsements back.
+
+* Follow companies you admire so you see their updates and jobs first.
+
 ### LinkedIn Connections
 Something to think about is how many people you're connected to on LinkedIn. The more connections that you have, the easier it is for you to get introductions to a company, and the easier it is for employers to find your profile. So be intentional, and aim to have **at least 50 connections** right now.
 
 Search for and connect with past and current coworkers, past and current students from Code the Dream, your family, friends, and people you meet at networking events. LinkedIn also helps you find people to connect. Just click the "My Network" link in the top navigation. When the new page loads, you'll see a variety of people you may know.
 
 LinkedIn is far less personal than other social media platforms, and it is intended for networking. So, it's okay to extend and accept invitations to connect with other LinkedIn users, even if they're strangers.
+
+# Your LinkedIn To-Do List
+
+* Connect with at least 10 new people this week on LinkedIn (classmates, mentors, alumni, or developers at companies you admire).
+
+* Select at least 2 people on LinkedIn and send them one of the provided message templates.
+
+* Find and join at least 2 LinkedIn groups relevant to web development, junior developers, or local tech communities.
+
+* Imagine you’ve landed a 20-minute informational interview with a web developer. Write down 5 questions you would ask to learn about their career, skills, or advice for newcomers.
