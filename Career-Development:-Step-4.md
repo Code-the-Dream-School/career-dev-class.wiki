@@ -12,9 +12,8 @@ _Total Time: 1-2 hours_
 
 🤝 Recruiters
 
-🎯 Goal:
-Apply consistently and strategically while staying organized, safe, and focused on the right opportunities.
-
+**Goal:**
+By the end of this section, you should have a plan on how to apply consistently and strategically while understanding how to stay organized, safe, and focused on the right opportunities.
 
 ***
 
