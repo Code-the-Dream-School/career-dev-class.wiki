@@ -1,4 +1,9 @@
-
+# Overview
+📚 Before the Interview
+🎤 During the Interview
+✉️ After the Interview
+🛠️ Mock Interview Resources
+**Goal**: By the end of this session, you will know exactly what is needed make a strong, positive impression at every interview.
 
 ## [Recorded Video](https://www.youtube.com/watch?v=rdUY-4YoGvQ&list=PLYvE5YXWTfw9-_yq3le-MK0MLEeGRqZl2&index=1)
 _1 hr and 5 min_
