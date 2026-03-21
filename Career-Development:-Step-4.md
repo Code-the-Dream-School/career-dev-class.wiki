@@ -2,15 +2,15 @@
 
 _Total Time: 1-2 hours_
 
-🔍 Where to Find Jobs
+🔍 Where to Find Jobs: Using Job Boards
 
-🎯 How to Apply Strategically
+🎯 How to Apply Strategically: Leveraging Keywords
 
-🧠 Avoiding Job Scams
+🧠 Avoid Job Scams: Being Cautious and Careful
 
-📊 Tracking your Applications
+📊 Track your Applications: Staying Consistent and Following Up
 
-🤝 Recruiters
+🤝 Recruiters: To Use Them or Not?
 
 **Goal:**
 By the end of this section, you should have a plan on how to apply consistently and strategically while understanding how to stay organized, safe, and focused on the right opportunities.
@@ -183,6 +183,8 @@ _Bonus: You can sort and filter your spreadsheet to focus on the hottest leads._
 Recruitment agencies vary wildly in quality, and their usefulness varies from location to location. Keep in mind that you are a product to them; their business model is to throw as many viable bodies at their client as acceptable in the hope one sticks.
 
 If they have a special deal to source candidates for an employer, this might be a good thing, but often you will have recruiters that do cold pitches with you to test the material. In some locations, tech recruiters are the norm for how you land your first job. In others, they are total wastes of time. Ask around to figure out how your local tech scene works.
+
+Beware of any type of recruiter that costs money or asks for a percentage of your future salary as compensation! These are typically not worth it, and you avoid these if they approach you.
 
 ## Any other tips for starting my job search?
 
