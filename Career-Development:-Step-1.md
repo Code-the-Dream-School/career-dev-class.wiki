@@ -8,7 +8,7 @@ _Total Time: ~5 hrs total_
 
 🌎 Part 2: Understanding the Job Market (4 tasks, 30 min each)
 
-🎯 **Goal**:
+**Goal**:
 By the end of this section, you'll gain clarity on your strengths, target roles, and the skills needed to break into the job market.
 
 ***
