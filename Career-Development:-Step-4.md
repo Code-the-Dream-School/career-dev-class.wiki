@@ -1,4 +1,4 @@
-# Job Searching FAQs
+# Job Searching
 
 🔍 Where to Find Jobs
 
