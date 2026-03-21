@@ -1,6 +1,6 @@
 # Overview
 
-⏱ Total Time: ~5 hours
+_Total Time: ~5 hours_
 
 🎥 Watch workshop (optional, 50 min)
 
