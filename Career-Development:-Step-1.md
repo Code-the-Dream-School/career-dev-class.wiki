@@ -9,7 +9,7 @@ _Total Time: ~5 hrs total_
 🌎 Part 2: Understanding the Job Market (4 tasks, 30 min each)
 
 🎯 **Goal**:
-By the end, you’ll have clear direction for your job search that includes your top strengths, the roles you want to target, key skills employers are looking for, and a better understanding of where you fit in the job market.
+By the end of this section, you'll gain clarity on your strengths, target roles, and the skills needed to break into the job market.
 
 ***
 
