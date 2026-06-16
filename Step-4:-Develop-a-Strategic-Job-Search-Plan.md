@@ -1,4 +1,5 @@
-# Job Searching
+# Overview
+Learn where to apply, how to network, and how to focus your efforts effectively.
 
 _Total Time: 1-2 hours_
 
