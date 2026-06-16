@@ -1,4 +1,5 @@
 # Overview
+Understand your strengths, define your goals, and learn how the tech job market works.
 
 _Total Time: ~5 hrs total_
 
