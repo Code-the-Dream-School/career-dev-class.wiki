@@ -1,4 +1,5 @@
 # Overview
+Strengthen your LinkedIn profile, cover letters, GitHub, and online presence.
 
 _Total Time: 3-5 hours_
 
