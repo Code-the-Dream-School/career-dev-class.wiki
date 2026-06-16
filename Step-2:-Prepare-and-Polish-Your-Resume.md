@@ -1,4 +1,6 @@
 # Overview
+Craft a strong, targeted resume that highlights your skills and experience.
+
 _Total Time: ~5 hours_
 
 🎥 Watch resume workshop (optional, 51 min)
