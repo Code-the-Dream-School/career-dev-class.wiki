@@ -1,4 +1,4 @@
-# Overview
+# Step 5: Ace the Interview
 Prepare for technical and behavioral interviews with confidence.
 
 _Total Time: 3-5 hours_
