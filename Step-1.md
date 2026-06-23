@@ -1,4 +1,4 @@
-# Overview
+# Step 1: Build Your Career Foundation
 Understand your strengths, define your goals, and learn how the tech job market works.
 
 _Total Time: ~5 hrs total_
