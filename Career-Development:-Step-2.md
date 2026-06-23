@@ -1,4 +1,4 @@
-# Overview
+# Step 2: Prepare and Polish Your Resume
 Craft a strong, targeted resume that highlights your skills and experience.
 
 _Total Time: ~5 hours_
