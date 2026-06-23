@@ -1,4 +1,4 @@
-# Overview
+# Step 3: Build Your Professional Brand
 Strengthen your LinkedIn profile, cover letters, GitHub, and general online presence.
 
 _Total Time: 3-5 hours_
