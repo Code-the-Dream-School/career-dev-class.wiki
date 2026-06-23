@@ -1,5 +1,5 @@
 # Step 3: Build Your Professional Brand
-Strengthen your cover letter, LinkedIn profile, GitHub, portfolio, and general online presence.
+Strengthen your cover letter, GitHub, portfolio, LinkedIn profile, and general online presence.
 
 _Total Time: 3-5 hours_
 
@@ -7,11 +7,11 @@ _Total Time: 3-5 hours_
 
 ✍️ Write a basic cover letter (use a simple template)
 
+💻 Polish up your GitHub profile and/or portfolio
+
 🌐 Build or update your LinkedIn profile
 
 🤝 Start growing your network (connect + engage)
-
-💻 Polish up your GitHub profile and/or portfolio
 
 **Goal**:
 By the end of this section, you’ll have a complete LinkedIn profile and a reusable cover letter template to support your job applications.
