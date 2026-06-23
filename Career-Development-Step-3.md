@@ -305,3 +305,89 @@ LinkedIn is far less personal than other social media platforms, and it is inten
 * Find and join at least 2 LinkedIn groups relevant to web development, junior developers, or local tech communities.
 
 * Imagine you’ve landed a 20-minute informational interview with a web developer. Write down 5 questions you would ask to learn about their career, skills, or advice for newcomers.
+
+# GitHub & Portfolio
+
+## Do I Need a Portfolio?
+
+Short answer: Probably not.
+
+For most entry-level software developers and data engineers, your GitHub profile is much more important than a personal portfolio website.
+
+A portfolio can help (mostly if you're aiming for UX Design jobs or other design-heavy roles), but it is rarely the reason someone gets an interview. A strong GitHub profile, solid projects, good resume, and effective networking matter much more.
+
+However, if you do decide to create a portfolio, these are the aspects you want to make sure you include:
+* About Me
+* Resume
+* Projects
+* Contact Information
+* LinkedIn
+* GitHub
+
+Most importantly -- **keep it clean and easy to navigate.** Employers want to find information about your project as quickly and easily as possible. 
+
+## Polishing Your GitHub Profile
+
+When someone clicks your GitHub, they want to see:
+* Real projects (preferably deployed applications)
+* Meaningful code 
+* Evidence of problem-solving and that you can take a project form idea → finished product
+* Technologies relevant to the role
+* Clear documentation, README files, and/or project descriptions that are organized clearly and professionally 
+
+### Pinned Repositories
+
+This is the **most important** section of your GitHub profile.
+
+Pin 3–6 projects that best represent your skills. Remember, quality over quantity!
+
+Each project should include a README file that includes:
+
+1. Project Overview - what is this project?
+2. Features - what can it do?
+3. Technologies Used - what tools and frameworks were used?
+4. Screenshots - show the application.
+5. Live Demo - include a deployed version whenever possible.
+6. Installation Instructions - explain how to run it locally.
+7. Future Improvements - optional, but demonstrates product thinking.
+
+### FAQs about GitHub Profiles
+
+**Should I Include School or CTD Projects?**
+
+Yes! Make sure you can discuss the following for each project:
+* Your specific contributions
+* Technical decisions you made
+* Challenges you solved
+
+**What If It's a Common / Basic Project?**
+
+While hiring managers have seen to-do apps, weather apps, or calculator apps hundreds of times, there is still a way to make your project stand out. Make sure you emphasize the following:
+
+* Add your own features - which features did you implement personally?
+* Improve the design - what did you notice needed improvement and how did you change it?
+* Make it your own - what did this project teach you?
+
+**Should My GitHub Be Active?**
+
+Yes, but don't obsess over contribution graphs. Recruiters generally care much more about project quality, relevant technologies, and professional presentation rather than how many daily commits you have.
+
+
+**What Are Some Common Mistakes / Other Tips?**
+
+Don't pin empty repos or private repos. Private repositories don't help employers evaluate your work.
+
+Make your strongest projects public whenever possible.
+
+Don't over-engineer your GitHub profile or portfolio website. Spending 40 hours building a portfolio website is usually less valuable than spending 40 hours improving your projects.
+
+For any career changers - you don't need to hide your previous career. Many employers see transferable skills in teaching, healthcare, customer service, etc. That's what makes you unique compared to other candidates! Focus on how your previous experience strengthens your technical work.
+
+# Your GitHub Checklist
+
+Update your GitHub bio (feel free to reuse your LinkedIn About Me section or Resume Summary)
+Pin your best 3–6 repositories
+Improve README files for your top projects
+Add screenshots and demo links
+Clean up unfinished or confusing repositories
+Add LinkedIn and contact information
