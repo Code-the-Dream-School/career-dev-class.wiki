@@ -385,9 +385,14 @@ For any career changers - you don't need to hide your previous career. Many empl
 
 # Your GitHub Checklist
 
-Update your GitHub bio (feel free to reuse your LinkedIn About Me section or Resume Summary)
-Pin your best 3–6 repositories
-Improve README files for your top projects
-Add screenshots and demo links
-Clean up unfinished or confusing repositories
-Add LinkedIn and contact information
+1. Update your GitHub bio (feel free to reuse your LinkedIn About Me section or Resume Summary)
+
+2. Pin your best 3–6 repositories
+
+3. Improve README files for your top projects
+
+4. Add screenshots and demo links
+
+5. Clean up unfinished or confusing repositories
+
+6. Add LinkedIn and contact information
