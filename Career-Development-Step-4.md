@@ -200,8 +200,6 @@ If you want to learn as much as possible as quickly as possible, a startup or ag
 If you value mentorship, training, and stability, a large corporation may be a better choice.
 If mission and impact are important to you, consider nonprofits or government roles.
 
-![alt](https://images.ctfassets.net/e8i6c2002cqg/4i9ySZa1iYKKJUzAbmD91F/f15eebcc4b2f194696ed79eccad7b790/should-you-work-at-a-startup-or-a-corporation-flowchart.png)
-
 There is no "perfect" employer out there, so it's up to you to find an environment where the pros and cons fit your lifestyle and skillset!
 
 ## Should I customize my application for each job?
@@ -321,15 +319,52 @@ If they have a special deal to source candidates for an employer, this might be 
 
 Beware of any type of recruiter that costs money or asks for a percentage of your future salary as compensation! These are typically not worth it, and you avoid these if they approach you.
 
-## Any other tips for starting my job search?
+# Manage Your Job Search Like a Project
 
-Set a weekly application goal (e.g., 5–10 high-quality applications).
+Successful job seekers treat their job search like a project, not a lottery system! Learn how to create realistic job search goals based on your schedule and experience level.
 
-Network: Engage with recruiters and developers on LinkedIn.
+Set weekly goals, such as:
+* Submit 5-10 targeted applications
+* Reach out to 3 new professional contacts on LinkedIn
+* Conduct 1 informational interview with someone
+* Attend 1 networking event
+* Follow up with high-potential applications by sending a polite email or LinkedIn message if you haven’t heard back after 1–2 weeks
+* Spend 1 hour a day working on a small project
+* Spend 2 hours a week practicing algorithms
+* Submit at least 1 open-source contribution a week
 
-Follow up: If you haven’t heard back after 1–2 weeks, send a polite email or LinkedIn message.
+### Focus on High-Impact Activities
 
-Keep learning: Stay sharp by working on small projects, algorithms, or open-source contributions while you search.
+Not all job search activities produce the same results. Learn how to prioritize activities that consistently lead to interviews and job offers.
+
+**High Impact Activities**
+These activities often produce the best results because they help you stand out from the hundreds of applicants applying through job boards.
+
+* Referrals - ask friends, former coworkers, mentors, alumni, and community members whether their company is hiring.
+* Networking Conversations - conduct informational interviews with software developers, data engineers, recruiters, and hiring managers.
+* Alumni & Community Connections - connect with fellow CTD graduates, university alumni, and professional communities since people are more willing to help candidates who share a common background.
+* Recruiter Outreach - if a recruiter reaches out to you, respond to their message and ask to learn more (while being cautious of scams).
+* Applying Early - if a job posting you're excited about has been posted within 1-3 days, apply ASAP to be one of the first few candidates.
+
+_NOTE: Interviews - if you get a phone screening or interview, that should obviously take priority over all of these things!_
+
+**Lower Impact Activities**
+These activities aren't necessarily bad, but they tend to produce fewer interviews relative to the time invested.
+
+* Mass-Applying to Hundreds of Jobs - sending the same resume to every opening often results in a very low response rate.
+* Spending Weeks Perfecting Your Resume - a good resume matters, but small edits usually won't make as much difference as networking and referrals.
+* Building Yet Another Common Portfolio Project - if you already have several strong projects, additional projects (especially the most common ones that employers see over and over) may provide less value than networking or interview preparation.
+
+For most entry-level candidates, networking, referrals, and targeted applications consistently outperform mass-applying alone.
+
+### Identify Bottlenecks
+
+Learn how to diagnose what's actually preventing you from getting hired.
+Examples:
+* No interviews → Resume problem
+* First or second round interviews but no offers → Interview problem
+* Less than 5 applications each week → Consistency problem
+* Applying only to highly competitive companies → Strategy problem
 
 **Remember:**
 Most candidates only meet about 60–70% of the qualifications at most. These job postings are employers searching for their "dream" candidate - they don't expect to hire someone with everything listed, and they're a LOT more flexible than you might think. You won't know unless you try, so apply!
