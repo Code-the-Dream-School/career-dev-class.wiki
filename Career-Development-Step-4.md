@@ -136,23 +136,22 @@ Experiment with using any combination of the above keywords until you find what 
 
 Job alerts are automated notifications from job boards that send you new job postings matching your search criteria. Instead of manually searching every day, the jobs come directly to your inbox or app notifications.
 
-This is one of the easiest ways to ensure you're among the first applicants when new opportunities are posted.
+This is one of the easiest ways to ensure you're among the **first applicants** when new opportunities are posted.
 
-Most major job boards—including LinkedIn, Indeed, and ZipRecruiter—follow a similar process:
+Most major job boards (like LinkedIn, Indeed, and ZipRecruiter) follow a similar process:
 1. Search for a job title or keyword.
 2. Apply any filters (location, remote, experience level, etc.).
 3. Turn on the "Job Alert" or "Create Alert" option.
 4. Choose how often you'd like notifications (daily is usually best).
 5. Repeat for several different searches.
 
-After a week or two, review the types of jobs you're receiving. Ask yourself:
+After a week or two, **evaluate your process** and review the types of jobs you're receiving. Ask yourself:
 
 * Am I getting enough relevant jobs?
 * Are the jobs too senior?
-* Am I missing opportunities in related titles?
 * Should I broaden or narrow my keywords?
 
-The goal isn't to create as many alerts as possible! You should aim to create a handful of targeted alerts that consistently surface quality opportunities without overwhelming you.
+The goal isn't to create as many alerts as possible! You should aim to create a handful of **targeted alerts** that consistently surface quality opportunities without overwhelming you.
 
 ## Should I customize my application for each job?
 
@@ -168,7 +167,7 @@ Some quick tips in customizing:
 
 * Include the keywords in the Skills or Summary section of your resume -- make it easy to see these words in a quick 5 second glance of your resume! 
 
-* No, really, you need to match the keywords EXACTLY -- do they use the term "Node.js" instead of just "Node?" Change it in your resume to match how they've written it in the job description. ATS can be incredibly narrow in their definition.
+* No, really, you need to match the keywords EXACTLY -- do they use the term "Node.js" instead of just "Node?" Change it in your resume to match how they've written it in the job description. ATS can sometimes be incredibly narrow in their definition.
 
 # Avoiding Job Scams
 
@@ -176,11 +175,22 @@ In this job market, you are bound to come across or hear from someone about a jo
 
 ![](https://media.licdn.com/dms/image/C4D12AQENXZL3i5ejXg/article-cover_image-shrink_600_2000/0/1612634245901?e=2147483647&v=beta&t=d6viTW1v6WO_DP_a6TFKFypM0I_UCfAT_gT5-GgNQk4)
 
-No company will hire you strictly via email or text-only interviews. No one will. If you do not have at least 1-2 actual conversations with someone at the company, just walk away (virtually). 
+❌ No company will hire you strictly via email or text-only interviews. No one will. If you do not have at least 1-2 actual conversations with someone at the company, just walk away (virtually). 
 
 And yes, just because they have a legit company profile on LinkedIn and a website, and a few blog posts about them, does not mean they are legit. The biggest red flags are:
 1. Non-communication (only via email or text) and almost immediately giving you an offer after a few interactions, and
 2. Asking you to buy a gift card, "return" a bounced check, or other odd requests involving money.
+
+A pink flag doesn't necessarily mean the opportunity is bad, but it does mean you should ask more questions and proceed with caution before investing significant time in the application process.
+
+Some pink flags include:
+* The interview process is unusually short (for example, one brief interview followed by an offer).
+* The company has consistently poor reviews on sites like Glassdoor, especially around management, culture, or turnover.
+* The company has little to no online presence or employee information.
+* The job posting is very vague about responsibilities, technologies, or qualifications.
+* The interviewer struggles to clearly explain the role, team, or expectations.
+* The role appears to have been reposted repeatedly for months.
+* The hiring process feels disorganized with many typos in written communication, missed meetings, or conflicting information.
 
 If you are not sure, contact us! We are here to help.
 
@@ -212,7 +222,6 @@ Make a simple spreadsheet with columns like:
 _Bonus: You can sort and filter your spreadsheet to focus on the hottest leads._
 
 ![](https://i.ytimg.com/vi/rqqrZp4wPc8/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDQiVZJTJ5jc75u-FXwQ1njCFjeoQ)
-
 
 2. **[Huntr](https://huntr.co/)**
 
