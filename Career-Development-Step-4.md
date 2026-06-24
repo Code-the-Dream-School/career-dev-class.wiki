@@ -153,6 +153,53 @@ After a week or two, **evaluate your process** and review the types of jobs you'
 
 The goal isn't to create as many alerts as possible! You should aim to create a handful of **targeted alerts** that consistently surface quality opportunities without overwhelming you.
 
+## Evaluating Job Opportunities
+
+Not every opportunity is worth pursuing. Learn how to evaluate jobs strategically so you can focus your time on roles that are most likely to lead to interviews, offers, and long-term career growth.
+
+### Is This Actually an Entry-Level Job?
+
+Many "entry-level" jobs ask for 0–5 years of experience, but that doesn't necessarily mean you shouldn't apply.
+
+Example:
+
+"Associate Software Engineer - 3 years experience required" → Still potentially worth applying to.
+
+"Principal Software Engineer - 8+ years experience required" → Probably not a good use of your time.
+
+### Are There Jobs or Companies to Avoid? 
+
+Titles that include "Principal," "Staff," "Distinguished," "Founding," "Architect," or "Fellow" engineer titles are often very senior roles that require several years of experience, so be very cautious when proceeding with this type of job. 
+
+You also want to learn how to identify warning signs in job postings and interview processes. Examples include:
+* Unpaid trial projects or take-home assignments requiring 20+ hours.
+* "Rockstar" or "ninja" or "we are a family" language.
+* 4 or more interview rounds for entry-level positions.
+
+### Are There Industries to Avoid or Prioritize? 
+
+The best industry depends on your learning style, career goals, risk tolerance, and preferred work environment. Here are some examples:
+
+**Startups and Small Organizations** -> You wear many hats and gain experience quickly, but oftentimes have less structured onboarding and mentorship. 
+* Example: You might spend one week building a feature, the next week fixing production bugs, and the week after talking directly with customers about their needs.
+
+**Nonprofits** -> Your work can feel meaningful and often these places are more open to hiring diversely, but salaries may be lower and they may have fewer resources in general. 
+* Example: You might help build software that connects families with public benefits, supports educational access, or improves healthcare outcomes.
+
+**Government** -> You often have excellent benefits and stable work schedules, but the hiring process and workplace changes may be slow with promotions/salary growth can be less flexible.
+* Example: You might work on systems that support transportation, public health, taxes, benefits administration, or emergency services.
+
+**Large corporations** -> You'll often have structured training programs, established mentorship, and competitive salaries, but your role is usually a smaller scope of responsibility with more meetings/bureaucracy, so your career progression and seeing the impact of your work may be slower. 
+* Example: Rather than building an entire application, you may spend several months improving one feature used by millions of customers.
+
+_There isn't a universally "best" option._
+
+If you want to learn as much as possible as quickly as possible, a startup or agency may be a good fit.
+If you value mentorship, training, and stability, a large corporation may be a better choice.
+If mission and impact are important to you, consider nonprofits or government roles.
+
+There is no "perfect" employer out there, so it's up to you to find an environment where the pros and cons fit your lifestyle and skillset!
+
 ## Should I customize my application for each job?
 
 Review the previous section about Resume Strategy -- if this is High Priority or Medium Priority job, some customization may be worth it. 
@@ -168,6 +215,34 @@ Some quick tips in customizing:
 * Include the keywords in the Skills or Summary section of your resume -- make it easy to see these words in a quick 5 second glance of your resume! 
 
 * No, really, you need to match the keywords EXACTLY -- do they use the term "Node.js" instead of just "Node?" Change it in your resume to match how they've written it in the job description. ATS can sometimes be incredibly narrow in their definition.
+
+### Can I stand out as a career changer when customizing my application?
+
+Yes! Your previous career is not a weakness and in fact, can be a strength, especially if you know how to position it effectively. Learn how to connect your previous experience to the skills employers value.
+
+**Customer Service Representative** → Software Developer = Communication, problem-solving under pressure, conflict resolution, understanding user needs and pain points
+
+**Retail Worker** → Frontend Developer = customer empathy, working in fast-paced environments, translating customer feedback into solutions
+
+**Restaurant/Hospitality Worker** → Software Engineer = Handling competing demands, prioritization, staying calm under pressure, teamwork
+
+**Small Business Owner** → Full Stack Developer = Problem-solving, project ownership, customer communication, resourcefulness and self-direction
+
+**Teacher** → Software Developer = Communication, mentoring, explaining complex concepts, breaking large problems into manageable steps
+
+**Healthcare Worker** → Data Engineer = Attention to detail, following established procedures, managing high-stakes situations with accuracy
+
+This can work for job seekers who may have gaps or other types of nonlinear career paths, such as:
+
+**Refugee or Immigrant** → Any Tech Role = Resilience, adaptability, learning new systems and environments, cross-cultural communication, multilingual skills
+
+**Parent/Caregiver Returning to the Workforce** → Any Tech Role = Project management, planning and coordination, resource management, adaptability, balancing multiple responsibilities
+
+One of the most important mindset shifts for career changers is this:
+
+Even if you don't have the best technical skills, employers always want to hire someone who can work effectively on a team, communicate clearly, solve problems, learn new things, and deliver results.
+
+Many career changers already have years of experience in those areas. The challenge is learning how to **translate that experience** into language that resonates with hiring managers in tech.
 
 # Avoiding Job Scams
 
