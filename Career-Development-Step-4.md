@@ -25,6 +25,8 @@ Now that you have your resume, LinkedIn, and cover letter template all ready, th
 
 First, you can start by checking the most popular job boards like Indeed, LinkedIn Jobs, Glassdoor, and ZipRecruiter. However, here's a couple more that focus on niche topics:
 
+[Hiring Cafe](https://hiring.cafe/) -- A job board that links directly to the company website
+
 [DiversityWorkers](https://www.diversityworkers.com/) -- A simple job board focused on diversity
 
 [Diversity Tech](https://jobs.diversifytech.com/) -- For underrepresented people in tech
@@ -49,18 +51,21 @@ First, you can start by checking the most popular job boards like Indeed, Linked
 
 [We Work Remotely](https://weworkremotely.com/) -- For remote jobs
 
-
 # How to Apply Strategically
 
-First, you can make your job search more effective with keywords:
+## Leveraging Keywords
 
-Use keywords that match your skills, tech stack, and preferred job titles. For example:
+First, you can make your job search more effective with keywords! Use keywords that match your skills, tech stack, and preferred job titles. For example:
 
-Frontend Developer → "React," "JavaScript," "CSS," "Frontend"
+**Frontend Developer** → "React," "JavaScript," "CSS," "Frontend"
 
-Backend Developer → "Node.js," "Ruby on Rails," "API," "Backend"
+**Backend Developer** → "Node.js," "Ruby on Rails," "API," "Backend"
 
-Full Stack Developer → combine frontend + backend keywords and/or use "Fullstack"
+**Full Stack Developer** → combine frontend + backend keywords and/or use "Fullstack"
+
+**Data Engineer** → "Data Engineer," "Python," "SQL," "ETL," "Data," "Data Pipeline"
+
+**Data Analyst** → "Data Analyst," "SQL," "Python," "Analytics"
 
 Below is a list of job titles that our CTD alumni have landed in over the years. Feel free to utilize these as keywords in your own job search! 
 
@@ -107,6 +112,47 @@ _Please be mindful that backgrounds and years of experience of our CTD alumni va
 * Test Analyst
 * UI/UX Designer
 * Web Designer
+
+If you're focused on entry-level type of tech roles, you may want to search terms like:
+* Junior
+* Associate
+* Entry Level
+* Early Career
+* Emerging Talent
+* Training
+* Program
+* New Grad
+* Graduate
+* Apprentice
+* Fellowship
+* Trainee
+* Engineer I
+* Developer I
+* Level 1
+
+Experiment with using any combination of the above keywords until you find what you're looking for! Once you find your preferred combination, set up job alerts.
+
+## Create Multiple Job Alerts
+
+Job alerts are automated notifications from job boards that send you new job postings matching your search criteria. Instead of manually searching every day, the jobs come directly to your inbox or app notifications.
+
+This is one of the easiest ways to ensure you're among the first applicants when new opportunities are posted.
+
+Most major job boards—including LinkedIn, Indeed, and ZipRecruiter—follow a similar process:
+1. Search for a job title or keyword.
+2. Apply any filters (location, remote, experience level, etc.).
+3. Turn on the "Job Alert" or "Create Alert" option.
+4. Choose how often you'd like notifications (daily is usually best).
+5. Repeat for several different searches.
+
+After a week or two, review the types of jobs you're receiving. Ask yourself:
+
+* Am I getting enough relevant jobs?
+* Are the jobs too senior?
+* Am I missing opportunities in related titles?
+* Should I broaden or narrow my keywords?
+
+The goal isn't to create as many alerts as possible! You should aim to create a handful of targeted alerts that consistently surface quality opportunities without overwhelming you.
 
 ## Should I customize my application for each job?
 
