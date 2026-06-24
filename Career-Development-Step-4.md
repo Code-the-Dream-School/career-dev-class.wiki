@@ -145,6 +145,8 @@ Most major job boards (like LinkedIn, Indeed, and ZipRecruiter) follow a similar
 4. Choose how often you'd like notifications (daily is usually best).
 5. Repeat for several different searches.
 
+![Job Alert Example](https://cdn.prod.website-files.com/68de64a5121739ae493c912e/68f8feddc5c2ee02b5660b91_66d8e6039f4f031e56cbef09_image_2024-03-11_124931584.webp)
+
 After a week or two, **evaluate your process** and review the types of jobs you're receiving. Ask yourself:
 
 * Am I getting enough relevant jobs?
