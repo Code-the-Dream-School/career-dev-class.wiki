@@ -200,6 +200,8 @@ If you want to learn as much as possible as quickly as possible, a startup or ag
 If you value mentorship, training, and stability, a large corporation may be a better choice.
 If mission and impact are important to you, consider nonprofits or government roles.
 
+![alt](https://images.ctfassets.net/e8i6c2002cqg/4i9ySZa1iYKKJUzAbmD91F/f15eebcc4b2f194696ed79eccad7b790/should-you-work-at-a-startup-or-a-corporation-flowchart.png)
+
 There is no "perfect" employer out there, so it's up to you to find an environment where the pros and cons fit your lifestyle and skillset!
 
 ## Should I customize my application for each job?
