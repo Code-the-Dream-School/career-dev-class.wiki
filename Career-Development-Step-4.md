@@ -250,7 +250,7 @@ Many career changers already have years of experience in those areas. The challe
 
 In this job market, you are bound to come across or hear from someone about a job posting or interview process that is “too good to be true”. Usually, it is. 
 
-![](https://media.licdn.com/dms/image/C4D12AQENXZL3i5ejXg/article-cover_image-shrink_600_2000/0/1612634245901?e=2147483647&v=beta&t=d6viTW1v6WO_DP_a6TFKFypM0I_UCfAT_gT5-GgNQk4)
+![Job Scam Image](https://media.licdn.com/dms/image/C4D12AQENXZL3i5ejXg/article-cover_image-shrink_600_2000/0/1612634245901?e=2147483647&v=beta&t=d6viTW1v6WO_DP_a6TFKFypM0I_UCfAT_gT5-GgNQk4)
 
 ❌ No company will hire you strictly via email or text-only interviews. No one will. If you do not have at least 1-2 actual conversations with someone at the company, just walk away (virtually). 
 
