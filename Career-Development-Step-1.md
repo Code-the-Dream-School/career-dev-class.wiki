@@ -159,7 +159,7 @@ Your goal is to find answers to questions like…
 
 Does this image look familiar? If you've done any of the things described in this picture, you've experienced Imposter Syndrome!
 
-![alt](https://www.verywellhealth.com/thmb/otwqoJ3HstZgmwYzRsZYT8wYrjo=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/imposter-syndrome-5089237-Final-d5b53a0d2f9b4a568022933d5f267930.jpg)
+![alt](https://github.com/Code-the-Dream-School/career-dev-class/blob/a162672a360f80b38907369da151b8db352c9381/images/imposter-syndrome-5089237-Final-d5b53a0d2f9b4a568022933d5f267930.jpg)
 
 The term “impostor phenomenon” was coined in 1978 by Georgia State University psychology professor Pauline Clance and psychologist Suzanne Imes in a study of high-achieving women. These psychologists discovered that many of their female clients seemed unable to internalize and accept their achievements. Instead, in spite of consistent objective data to the contrary, they attributed their successes to serendipity, luck, contacts, timing, perseverance, charm, or even the ability to appear more capable than they felt themselves to be (i.e faking it).
 
@@ -172,7 +172,7 @@ There's nothing like looking at job postings to make you feel like you know abso
 So if this happens to you, look back at these exercises and remember your strengths, your perseverance, and how far you've come!
 
 
-![alt](https://www.theladders.com/wp-content/uploads/ts-requirements_required-1.png)
+![alt](https://github.com/Code-the-Dream-School/career-dev-class/blob/a162672a360f80b38907369da151b8db352c9381/images/ts-requirements_required-1.png)
 
 **Q: What if I don’t meet all the requirements?**
 
