@@ -140,7 +140,7 @@ When you answer these behavioral type questions, follow these guidelines:
 * **Record yourself and watch the recording:** It might be painful and make you cringe, but I promise you'll notice things about yourself that will help you strengthen your interviewing skills. Are you saying "um" too often? Do you sound too quiet or unsure? Are you looking away from the camera all the time? Pay attention to these patterns and correct them the next time you record yourself answering the question.
 * **Follow the STAR method:** We've mentioned the STAR method below, but here are some examples:
 
-![](https://www.agilus.ca/hs-fs/hubfs/Behavioral%20questions%20(1).png?width=1414&name=Behavioral%20questions%20(1).png)
+![](https://github.com/Code-the-Dream-School/career-dev-class/blob/21101da2cc7e853e93ecc041f618965741e6ab9c/images/image%20(21).png)
 
 ![](https://joannaesl.com/wp-content/uploads/2022/05/image.png?w=1024)
 
