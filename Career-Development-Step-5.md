@@ -156,7 +156,7 @@ You do NOT want to be the person to share a number first. If they ask this quest
 
 **Estimate it!** If the salary range was shared in the job posting or you've found an estimate on Glassdoor already, you can always share that. "I saw in the job posting that the salary range for this role was $___ to $___. Is that still correct?"
 
-![](https://www.thebalancemoney.com/thmb/QUoDnVaHywok4CNMT7NnfV8sk88=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/interview-questions-about-your-salary-expectations-2061235-edit-05e093aeb8934853ac645f38714bd831.jpg)
+![](https://github.com/Code-the-Dream-School/career-dev-class/blob/3b1d8664a8543e5261c99e9054f043fd06e36c27/images/interview-questions-about-your-salary-expectations-2061235-edit-05e093aeb8934853ac645f38714bd831.jpg)
 
 ## During the Interview
 
