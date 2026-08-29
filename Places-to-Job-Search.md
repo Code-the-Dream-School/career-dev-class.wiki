@@ -1,6 +1,8 @@
 **Places to Job Search**
 
-We know not every place listed will apply to everyone, but we wanted you to have choices. We encourage you to go through the list and find and try at least 5 to 10 sites that are your favorites. The ones that best fit most CTD students are **highlighted**. 
+We know not every place listed will apply to everyone, but we wanted you to have choices. We encourage you to go through the list and find and try at least 5 to 10 sites that are your favorites. 
+
+✱  **A star \= worth check this one weekly.** Starred boards are the ones that are genuinely useful if you are early in your career, changing fields, or working in JavaScript, Ruby on Rails, React, Node, or Python — because they either filter for junior roles, weight portfolios over degrees, or have low enough competition that a newer developer gets read.
 
 [**Start with our Employer Partners:**](#start-with-our-employer-partners:)
 
@@ -31,9 +33,6 @@ We know not every place listed will apply to everyone, but we wanted you to have
 [Company Research — Not Job Boards But Still Essential](#company-research-—-not-job-boards-but-still-essential)
 
 [A note on how to use this list](#a-note-on-how-to-use-this-list)
-
-**Highlighted** \= Personal CTD Favorite  
-✱  **A star \= worth check this one weekly.** Starred boards are the ones that are genuinely useful if you are early in your career, changing fields, or working in JavaScript, Ruby on Rails, React, Node, or Python — because they either filter for junior roles, weight portfolios over degrees, or have low enough competition that a newer developer gets read.
 
 ## **Start with our Employer Partners:**
 
