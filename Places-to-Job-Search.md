@@ -4,36 +4,6 @@ We know not every place listed will apply to everyone, but we wanted you to have
 
 ✱  **A star \= worth checking this one weekly.** Starred boards are the ones that are genuinely useful if you are early in your career, changing fields, or working in JavaScript, Ruby on Rails, React, Node, or Python — because they either filter for junior roles, weight portfolios over degrees, or have low enough competition that a newer developer gets read.
 
-[**Start with our Employer Partners:**](#start-with-our-employer-partners:)
-
-[**Where Else to Search for Open Roles:**](#where-else-to-search-for-open-roles:)
-
-[**WEBSITES to Search for Open Roles:**](#websites-to-search-for-open-roles:)
-
-[Our Top Faves](#our-top-faves)
-
-[Big General Boards](#big-general-boards)
-
-[Remote-Only Boards](#remote-only-boards)
-
-[Startup and Developer-Specific Boards](#startup-and-developer-specific-boards)
-
-[UX and Product Design](#ux-and-product-design)
-
-[Project and Product Management](#project-and-product-management)
-
-[Diversity, Affinity, and Community Boards](#diversity,-affinity,-and-community-boards)
-
-[For Immigrants, Refugees, and Newcomers to the US](#for-immigrants,-refugees,-and-newcomers-to-the-us)
-
-[Freelance and Contract Marketplaces](#freelance-and-contract-marketplaces)
-
-[Communities and Slack Groups with Job Channels](#communities-and-slack-groups-with-job-channels)
-
-[Company Research — Not Job Boards But Still Essential](#company-research-—-not-job-boards-but-still-essential)
-
-[A note on how to use this list](#a-note-on-how-to-use-this-list)
-
 ## **Start with our Employer Partners:**
 
 * ✱ [**Open Job Listings for CTD**](https://airtable.com/appY2AUgdy9lc9OMv/shrlWl6r0hH2Chwg4) and ✱ [**Events & Networking Opportunities for CTD**](https://airtable.com/appY2AUgdy9lc9OMv/shrxhPFrnvulFEP3r) \- Here are active jobs and career events that one of our CTD staff members is constantly updating every week.   
