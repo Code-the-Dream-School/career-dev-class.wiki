@@ -4,6 +4,16 @@ We know not every place listed will apply to everyone, but we wanted you to have
 
 ✱  **A star \= worth checking this one weekly.** Starred boards are the ones that are genuinely useful if you are early in your career, changing fields, or working in JavaScript, Ruby on Rails, React, Node, or Python — because they either filter for junior roles, weight portfolios over degrees, or have low enough competition that a newer developer gets read.
 
+#### **A note on how to use this list**
+
+* **Apply through the company’s own careers page** whenever you can find the role there. Fewer applicants take that extra step, and your application skips a layer of aggregation.
+
+* Pick three starred boards and check them on the same day each week. **Consistency beats coverage**\! Applying to five well-matched roles you found early is better than fifty you found late.
+
+* Roughly 1 in 7 postings stays open for 30 or more days without being filled, and those "ghost jobs" concentrate at senior and executive levels. Entry-level postings are somewhat more likely to be real, which is a small piece of good news.
+
+* Community referrals fill more junior roles than boards do\! Spending one hour a week in Virtual Coffee or an affinity Slack is still dedicated time towards your job search.
+
 ## **Start with our Employer Partners:**
 
 * ✱ [**Open Job Listings for CTD**](https://airtable.com/appY2AUgdy9lc9OMv/shrlWl6r0hH2Chwg4) and ✱ [**Events & Networking Opportunities for CTD**](https://airtable.com/appY2AUgdy9lc9OMv/shrxhPFrnvulFEP3r) \- Here are active jobs and career events that one of our CTD staff members is constantly updating every week.   
@@ -40,7 +50,7 @@ We know not every place listed will apply to everyone, but we wanted you to have
 
 *Reviewed and updated August 2026*
 
-| Before you apply anywhere: a real warning The FBI and LinkedIn issued a joint warning in July 2026: nearly 25,000 employment scam reports in 2025 and about $363 million lost. These scams deliberately target immigrants, refugees, and people who are entry-level job seekers, because the pressure to say yes is higher. Some rules that will keep you safe: No legitimate employer ever asks you for money — not for training, equipment, background checks, or "processing" and not in the form of gift cards, giving/returning a check, or any other ways of receiving or forwarding money.  Never send ID documents, a passport, a Social Security number, or bank details before you have a signed written offer from a verified company. When applying, you should be applying for this job on the company’s own careers page. If it is not there, this does NOT mean the job is a scam, but it means you should be extra cautious.  *If something feels wrong, bring it to a staff member at CTD before you respond. You will not be the first person to ask\!* |
+| _Before you apply anywhere: a real warning The FBI and LinkedIn issued a joint warning in July 2026: nearly 25,000 employment scam reports in 2025 and about 63 million lost. These scams deliberately target immigrants, refugees, and people who are entry-level job seekers, because the pressure to say yes is higher. Some rules that will keep you safe: No legitimate employer ever asks you for money — not for training, equipment, background checks, or "processing" and not in the form of gift cards, giving/returning a check, or any other ways of receiving or forwarding money.  Never send ID documents, a passport, a Social Security number, or bank details before you have a signed written offer from a verified company. When applying, you should be applying for this job on the company’s own careers page. If it is not there, this does NOT mean the job is a scam, but it means you should be extra cautious. If something feels wrong, bring it to a staff member at CTD before you respond. You will not be the first person to ask!_ |
 | :---- |
 
 ### **Our Top Faves**
@@ -216,13 +226,3 @@ We know not every place listed will apply to everyone, but we wanted you to have
 * [**InHerSight**](https://www.inhersight.com/) **—** Employer ratings from women across thousands of companies, covering things like flexibility, management, and parental leave. Treat it as a research tool: the job board itself is thin.
 
 * [**Levels.fyi**](https://www.levels.fyi/) **—** Crowdsourced compensation data broken out by company, level, and location. Use it before any salary conversation so you know what a junior or mid-level offer should actually look like in your market.
-
-#### **A note on how to use this list**
-
-* **Apply through the company’s own careers page** whenever you can find the role there. Fewer applicants take that extra step, and your application skips a layer of aggregation.
-
-* Pick three starred boards and check them on the same day each week. **Consistency beats coverage**\! Applying to five well-matched roles you found early is better than fifty you found late.
-
-* Roughly 1 in 7 postings stays open for 30 or more days without being filled, and those "ghost jobs" concentrate at senior and executive levels. Entry-level postings are somewhat more likely to be real, which is a small piece of good news.
-
-* Community referrals fill more junior roles than boards do\! Spending one hour a week in Virtual Coffee or an affinity Slack is still dedicated time towards your job search.
