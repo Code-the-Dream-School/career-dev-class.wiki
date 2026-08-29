@@ -50,9 +50,8 @@ We know not every place listed will apply to everyone, but we wanted you to have
 
 *Reviewed and updated August 2026*
 
-> _Before you apply anywhere:_ 
-
-> _A real warning The FBI and LinkedIn issued a joint warning in July 2026: nearly 25,000 employment scam reports in 2025 and about 63 million lost. These scams deliberately target immigrants, refugees, and people who are entry-level job seekers, because the pressure to say yes is higher. Some rules that will keep you safe: 
+> _Before you apply anywhere, read this warning:_
+> The FBI and LinkedIn issued a joint warning in July 2026: nearly 25,000 employment scam reports in 2025 and about 63 million lost. These scams deliberately target immigrants, refugees, and people who are entry-level job seekers, because the pressure to say yes is higher. Some rules that will keep you safe: 
 > * No legitimate employer ever asks you for money — not for training, equipment, background checks, or "processing" and not in the form of gift cards, giving/returning a check, or any other ways of receiving or forwarding money.  
 > * Never send ID documents, a passport, a Social Security number, or bank details before you have a signed written offer from a verified company. 
 > * When applying, you should be applying for this job on the company’s own careers page. If it is not there, this does NOT mean the job is a scam, but it means you should be extra cautious. If something feels wrong, bring it to a staff member at CTD before you respond. You will not be the first person to ask!_
