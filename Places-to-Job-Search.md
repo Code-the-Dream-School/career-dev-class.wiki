@@ -1,4 +1,5 @@
 **Places to Job Search**
+*Reviewed and updated August 2026*
 
 We know not every place listed will apply to everyone, but we wanted you to have choices. We encourage you to go through the list and find and try at least 5 to 10 sites that are your favorites. 
 
@@ -19,7 +20,7 @@ We know not every place listed will apply to everyone, but we wanted you to have
 * ✱ [**Open Job Listings for CTD**](https://airtable.com/appY2AUgdy9lc9OMv/shrlWl6r0hH2Chwg4) and ✱ [**Events & Networking Opportunities for CTD**](https://airtable.com/appY2AUgdy9lc9OMv/shrxhPFrnvulFEP3r) \- Here are active jobs and career events that one of our CTD staff members is constantly updating every week.   
   * We do **NOT** have connections to any of these jobs or employers. However, these have been “vetted” based on the general experience and preferences of our job seekers.
 
-* [**YUPRO Placement**](https://yupro.com/) **\-**  YUPRO is a unique employer partner as they only provide services to job-seekers that have completed a non-profit, training development program (exactly like Code the Dream\!) Most job opportunities listed with YUPRO are contract and non-developer roles (but generally still W2 roles), but the few that are relevant have great potential in converting to permanent roles.  
+* ✱ [**YUPRO Placement**](https://yupro.com/) **\-**  YUPRO is a unique employer partner as they only provide services to job-seekers that have completed a non-profit, training development program (exactly like Code the Dream\!) Most job opportunities listed with YUPRO are contract and non-developer roles (but generally still W2 roles), but the few that are relevant have great potential in converting to permanent roles.  
   * [***Register with YUPRO***](https://jobs.yupro.com/candidate-registration/) ***so their recruiters can contact you:***  
     * Complete your [candidate registration](https://jobs.yupro.com/candidate-registration/) on the Join Our Talent Community page  
     * Select **"Code the Dream"** for the question, ***"Which training provider program did you complete?"***  
@@ -47,8 +48,6 @@ We know not every place listed will apply to everyone, but we wanted you to have
   * College fairs are usually in August-October and January-March. Oftentimes, the university ones are open to the public or to any alumni with a very loose definition of “alumni” (e.g. if you’ve ever taken a class there, etc.).
 
 ## **WEBSITES to Search for Open Roles:**
-
-*Reviewed and updated August 2026*
 
 > _Before you apply anywhere, read this warning:_
 > The FBI and LinkedIn issued a joint warning in July 2026: nearly 25,000 employment scam reports in 2025 and about 63 million lost. These scams deliberately target immigrants, refugees, and people who are entry-level job seekers, because the pressure to say yes is higher. Some rules that will keep you safe: 
