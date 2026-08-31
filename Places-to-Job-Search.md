@@ -5,7 +5,7 @@ We know not every place listed will apply to everyone, but we wanted you to have
 
 ✱  **A star \= worth checking this one weekly.** Starred boards are the ones that are genuinely useful if you are early in your career, changing fields, or working in JavaScript, Ruby on Rails, React, Node, or Python — because they either filter for junior roles, weight portfolios over degrees, or have low enough competition that a newer developer gets read.
 
-#### **A note on how to use this list**
+### **A note on how to use this list**
 
 * **Apply through the company’s own careers page** whenever you can find the role there. Fewer applicants take that extra step, and your application skips a layer of aggregation.
 
