@@ -1,4 +1,4 @@
-**Places to Job Search**
+# Places to Job Search
 *Reviewed and updated August 2026*
 
 We know not every place listed will apply to everyone, but we wanted you to have choices. We encourage you to go through the list and find and try at least 5 to 10 sites that are your favorites. 
