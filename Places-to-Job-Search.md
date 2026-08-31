@@ -117,7 +117,7 @@ We know not every place listed will apply to everyone, but we wanted you to have
 
 * [**TrueUp**](https://trueup.io/jobs) **—** An aggregator scanning well over 250,000 tech jobs in real time. Free to join and useful for discovery and market awareness, but it skews toward well-funded companies and senior individual contributors. Verify the seniority filters yourself rather than trusting the summary counts.
 
-**Language and/or Location-Specific Boards**
+## Tech Stack and/or Location-Specific Boards
 
 *Tiny boards with almost no noise. Each is a five-minute weekly check, not a primary channel.*
 
